@@ -1,0 +1,14 @@
+{
+  "snow": [
+    "./assets/weather/den/snow-0-57a5cedea9f5.webp",
+    "./assets/weather/den/snow-1-09ee057705ac.webp",
+    "./assets/weather/den/snow-2-6464e704e8ef.webp",
+    "./assets/weather/den/snow-3-bf034ceacd78.webp"
+  ],
+  "wet": [
+    "./assets/weather/den/wet-0-40264a028cfc.webp",
+    "./assets/weather/den/wet-1-7d1e7fe56525.webp",
+    "./assets/weather/den/wet-2-1eaf41302fd9.webp",
+    "./assets/weather/den/wet-3-0f9173df8a32.webp"
+  ]
+}

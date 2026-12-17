@@ -1,0 +1,146 @@
+{
+  "akl": {
+    "snow": "./assets/weather/akl/snow-0ecb232b8ee5.webp",
+    "wet": "./assets/weather/akl/wet-0ff4835253c1.webp"
+  },
+  "ath": {
+    "snow": "./assets/weather/ath/snow-69ffb0a4741b.webp",
+    "wet": "./assets/weather/ath/wet-889789c4ab2f.webp"
+  },
+  "aus": {
+    "snow": "./assets/weather/aus/snow-fbcf6d531e21.webp",
+    "wet": "./assets/weather/aus/wet-18c4496bced2.webp"
+  },
+  "ber": {
+    "snow": "./assets/weather/ber/snow-a085566e9ab7.webp",
+    "wet": "./assets/weather/ber/wet-a530e6b59cee.webp"
+  },
+  "bjs": {
+    "snow": "./assets/weather/bjs/snow-15afd014b27b.webp",
+    "wet": "./assets/weather/bjs/wet-49bffc04f06b.webp"
+  },
+  "bna": {
+    "snow": "./assets/weather/bna/snow-9f0b60d6d904.webp",
+    "wet": "./assets/weather/bna/wet-6997c3fcb74f.webp"
+  },
+  "chi": {
+    "snow": "./assets/weather/chi/snow-909114a2cb2b.webp",
+    "wet": "./assets/weather/chi/wet-efa17cd26bb1.webp"
+  },
+  "clt": {
+    "snow": "./assets/weather/clt/snow-ef520d8111ae.webp",
+    "wet": "./assets/weather/clt/wet-15de82e5b6d9.webp"
+  },
+  "col": {
+    "snow": "./assets/weather/col/snow-658831b25dd2.webp",
+    "wet": "./assets/weather/col/wet-8dd87f8ac3bc.webp"
+  },
+  "dal": {
+    "snow": "./assets/weather/dal/snow-d8c555502c11.webp",
+    "wet": "./assets/weather/dal/wet-1dc2f698eba3.webp"
+  },
+  "dxb": {
+    "snow": "./assets/weather/dxb/snow-cd817816da7e.webp",
+    "wet": "./assets/weather/dxb/wet-50bdd41bb8a0.webp"
+  },
+  "edi": {
+    "snow": "./assets/weather/edi/snow-0580855ff03a.webp",
+    "wet": "./assets/weather/edi/wet-e0b799e905a3.webp"
+  },
+  "fw": {
+    "snow": "./assets/weather/fw/snow-6ae7922a6daa.webp",
+    "wet": "./assets/weather/fw/wet-22493dec09da.webp"
+  },
+  "gva": {
+    "snow": "./assets/weather/gva/snow-b9d6635978e8.webp",
+    "wet": "./assets/weather/gva/wet-facc05ea9dd7.webp"
+  },
+  "hou": {
+    "snow": "./assets/weather/hou/snow-4e873b9ab1ad.webp",
+    "wet": "./assets/weather/hou/wet-8e856f4fad82.webp"
+  },
+  "ind": {
+    "snow": "./assets/weather/ind/snow-1c25e3d36a06.webp",
+    "wet": "./assets/weather/ind/wet-ee33673db2a5.webp"
+  },
+  "jax": {
+    "snow": "./assets/weather/jax/snow-21146efb57ed.webp",
+    "wet": "./assets/weather/jax/wet-1bda5af04bd2.webp"
+  },
+  "la": {
+    "snow": "./assets/weather/la/snow-5913c1075440.webp",
+    "wet": "./assets/weather/la/wet-005af3b1ef7f.webp"
+  },
+  "lis": {
+    "snow": "./assets/weather/lis/snow-8ed0775a0fe7.webp",
+    "wet": "./assets/weather/lis/wet-1881bbfa1e12.webp"
+  },
+  "lon": {
+    "snow": "./assets/weather/lon/snow-2c97fa33ece7.webp",
+    "wet": "./assets/weather/lon/wet-515201885f23.webp"
+  },
+  "nyc": {
+    "snow": "./assets/weather/nyc/snow-e5c54c273743.webp",
+    "wet": "./assets/weather/nyc/wet-a65b5a789985.webp"
+  },
+  "okc": {
+    "snow": "./assets/weather/okc/snow-4a2b886064a1.webp",
+    "wet": "./assets/weather/okc/wet-be09aa38da53.webp"
+  },
+  "par": {
+    "snow": "./assets/weather/par/snow-e4c6092e4ffd.webp",
+    "wet": "./assets/weather/par/wet-b4d0d6a75b9b.webp"
+  },
+  "phl": {
+    "snow": "./assets/weather/phl/snow-ccbc555f455c.webp",
+    "wet": "./assets/weather/phl/wet-ccbda4779a25.webp"
+  },
+  "phx": {
+    "snow": "./assets/weather/phx/snow-b19627c5239e.webp",
+    "wet": "./assets/weather/phx/wet-dd5acf539aaf.webp"
+  },
+  "prg": {
+    "snow": "./assets/weather/prg/snow-bc95ae00f72f.webp",
+    "wet": "./assets/weather/prg/wet-695e7ee5b77e.webp"
+  },
+  "rom": {
+    "snow": "./assets/weather/rom/snow-650a34311b8f.webp",
+    "wet": "./assets/weather/rom/wet-b4d08f712388.webp"
+  },
+  "sa": {
+    "snow": "./assets/weather/sa/snow-41c9907e15d3.webp",
+    "wet": "./assets/weather/sa/wet-17049d922c1b.webp"
+  },
+  "sd": {
+    "snow": "./assets/weather/sd/snow-c6aa65845db7.webp",
+    "wet": "./assets/weather/sd/wet-07c08dde21ab.webp"
+  },
+  "sea": {
+    "snow": "./assets/weather/sea/snow-c34fa037f479.webp",
+    "wet": "./assets/weather/sea/wet-0da5c5c7a9de.webp"
+  },
+  "sf": {
+    "snow": "./assets/weather/sf/snow-ad35a5717cd3.webp",
+    "wet": "./assets/weather/sf/wet-8e8022d9f611.webp"
+  },
+  "sin": {
+    "snow": "./assets/weather/sin/snow-d1d8091d98f1.webp",
+    "wet": "./assets/weather/sin/wet-642208f4b8fb.webp"
+  },
+  "sj": {
+    "snow": "./assets/weather/sj/snow-b9db1b1fc439.webp",
+    "wet": "./assets/weather/sj/wet-7b952e5377d7.webp"
+  },
+  "syd": {
+    "snow": "./assets/weather/syd/snow-0ca6d6df1a38.webp",
+    "wet": "./assets/weather/syd/wet-4e3378d6dd6e.webp"
+  },
+  "tyo": {
+    "snow": "./assets/weather/tyo/snow-f1acdef4246b.webp",
+    "wet": "./assets/weather/tyo/wet-423e3b8fb2d4.webp"
+  },
+  "van": {
+    "snow": "./assets/weather/van/snow-a2baa2242baa.webp",
+    "wet": "./assets/weather/van/wet-ff3654659a22.webp"
+  }
+}

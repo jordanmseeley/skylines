@@ -1,0 +1,968 @@
+{
+  "den1": {
+    "id": "den",
+    "name": "Union Station",
+    "thumb": "./assets/views/den1/thumb-afbac8962468.webp",
+    "src": [
+      "./assets/views/den1/src-0-88a0a210ace5.webp",
+      "./assets/views/den1/src-1-03272309a886.webp"
+    ],
+    "shape": [
+      "M0.0 55.2 40.0 46.4 76.0 47.2 80.0 30.4 120.0 31.2 160.0 16.0 208.0 31.2 244.8 30.4 250.4 48.0 272.0 52.8 320.0 44.8 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Denver Union Station",
+      "1701 Wynkoop Street",
+      "67 130 67 65 95 63 92 49 100 38 144 38 150 50 179 48 187 28 203 24 218 34 224 49 262 50 266 38 306 38 314 50 308 63 339 64 339 130 319 131 319 173 83 173 83 129",
+      true
+    ],
+    "story": "Follow the clock down to the three arched windows. The center arch lines up with the station entrance and the plaza beyond it."
+  },
+  "den2": {
+    "id": "den",
+    "name": "Highland Bridge",
+    "thumb": "./assets/views/den2/thumb-c38b05331a03.webp",
+    "src": [
+      "./assets/views/den2/src-0-135c24a032c8.webp",
+      "./assets/views/den2/src-1-64adfa372753.webp"
+    ],
+    "shape": [
+      "M0.0 109.6 48.0 110.4 96.0 86.4 120.0 95.2 128.0 76.8 160.0 90.4 188.0 59.2 196.8 88.0 252.8 96.0 256.0 69.6 273.6 69.6 273.6 80.0 292.0 78.4 320.0 97.6 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Highland Bridge",
+      "16th Street at I-25",
+      "32 149 73 91 109 59 152 37 192 30 225 33 260 52 302 102 329 151 319 151 280 92 242 52 213 40 192 43 165 59 123 104 88 153 68 153 115 89 160 49 119 63 74 106 40 149",
+      true
+    ],
+    "story": "The footbridge curves up around the path. Look between its slender suspension cables for the office towers on the other side of the highway."
+  },
+  "den3": {
+    "id": "den",
+    "name": "RiNo rooftop",
+    "thumb": "./assets/views/den3/thumb-2d2c4890e0a3.webp",
+    "src": [
+      "./assets/views/den3/src-0-e45452c20018.webp",
+      "./assets/views/den3/src-1-9cb5a0c1e609.webp"
+    ],
+    "shape": [
+      "M0.0 60.0 56.0 64.8 84.8 52.8 116.8 29.6 124.0 30.4 124.8 54.4 136.0 36.8 152.0 38.4 152.0 64.0 208.0 46.4 224.0 63.2 272.0 60.0 320.0 62.4 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "RiNo water tower",
+      "River North Art District",
+      "20 89 25 64 21 63 21 46 33 39 43 46 43 64 40 64 44 90",
+      true
+    ],
+    "story": "The painted tank rises just above the warehouse roof. Behind it, the tracks trace a diagonal through the district toward downtown."
+  },
+  "den4": {
+    "id": "den",
+    "name": "Red Rocks",
+    "thumb": "./assets/views/den4/thumb-6c398fead345.webp",
+    "src": [
+      "./assets/views/den4/src-0-ec0f997c6c3b.webp",
+      "./assets/views/den4/src-1-2be03923c0ee.webp"
+    ],
+    "shape": [
+      "M0.0 53.6 8.0 16.8 19.2 4.0 40.0 12.0 76.0 51.2 76.0 67.2 272.0 68.0 280.0 52.0 320.0 29.6 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Red Rocks Amphitheatre",
+      "18300 W Alameda Parkway, Morrison",
+      "106 163 106 120 122 120 142 114 203 108 270 115 281 120 302 120 302 164",
+      true
+    ],
+    "story": "From the upper rows, the stage sits between two natural walls of sandstone. Look past the roof to see the plains open out to the east."
+  },
+  "den5": {
+    "id": "den",
+    "name": "Lookout Mountain",
+    "thumb": "./assets/views/den5/thumb-9b81397a4595.webp",
+    "src": [
+      "./assets/views/den5/src-0-72fcd77eea5f.webp",
+      "./assets/views/den5/src-1-3e28bfad60d1.webp"
+    ],
+    "shape": [
+      "M0.0 59.2 136.0 63.2 320.0 62.4 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Downtown Denver",
+      "17th Street, Denver",
+      "246 91 246 82 272 79 275 74 281 78 300 77 315 88",
+      true
+    ],
+    "story": "From the foothills the towers almost disappear against the plains. Follow the highway through the valley to find the skyline on the horizon."
+  },
+  "nyc1": {
+    "id": "nyc",
+    "name": "Brooklyn Bridge Park",
+    "thumb": "./assets/views/nyc1/thumb-3e0ed9744e76.webp",
+    "src": [
+      "./assets/views/nyc1/src-0-3b4e387d895f.webp",
+      "./assets/views/nyc1/src-1-7423dad206a6.webp"
+    ],
+    "shape": [
+      "M0.0 88.0 60.0 72.0 75.2 80.0 76.8 59.2 88.0 60.0 88.0 91.2 102.4 92.0 103.2 44.0 113.6 44.0 116.0 88.0 129.6 76.0 130.4 54.4 140.0 54.4 147.2 92.8 180.8 88.0 248.0 88.8 249.6 22.4 262.4 19.2 304.0 24.0 304.0 101.6 320.0 104.0 320.0 180.0 0.0 180.0Z",
+      "M77.6 128.0 320.0 128.8 320.0 180.0 160.0 180.0Z",
+      270
+    ],
+    "mark": [
+      "Brooklyn Bridge",
+      "Brooklyn Bridge Park, Pier 1",
+      "311 166 312 107 131 146 131 141 312 99 312 28 328 24 380 30 379 88 400 83 400 97 380 102 384 166 363 166 359 108 342 108 344 166",
+      true
+    ],
+    "story": "The bridge deck points straight into Lower Manhattan. Trace the fine fan of cables back up to the two pointed arches above the East River."
+  },
+  "nyc2": {
+    "id": "nyc",
+    "name": "Central Park",
+    "thumb": "./assets/views/nyc2/thumb-0f4f5505277e.webp",
+    "src": [
+      "./assets/views/nyc2/src-0-b50b8da72dee.webp",
+      "./assets/views/nyc2/src-1-ce4f76d8519d.webp"
+    ],
+    "shape": [
+      "M0.0 40.0 96.0 68.0 97.6 20.8 108.0 20.8 108.0 70.4 128.0 69.6 128.0 29.6 136.0 29.6 136.8 79.2 168.8 67.2 196.0 54.4 215.2 73.6 216.0 7.2 223.2 6.4 224.8 76.0 240.8 28.8 248.0 72.0 264.0 39.2 276.0 41.6 320.0 42.4 320.0 180.0 0.0 180.0Z",
+      "M119.2 132.0 216.8 136.8 320.0 140.0 320.0 180.0 128.0 180.0Z",
+      270
+    ],
+    "mark": [
+      "Gapstow Bridge",
+      "Central Park, near East 62nd Street",
+      "126 154 143 144 170 140 194 144 213 150 208 161 181 151 160 151 144 160",
+      true
+    ],
+    "story": "Look for the low stone arch tucked into the trees. The pond frames its reflection below the narrow towers of Midtown."
+  },
+  "prg1": {
+    "id": "prg",
+    "name": "Old Town Square",
+    "thumb": "./assets/views/prg1/thumb-1e5d53b24b19.webp",
+    "src": [
+      "./assets/views/prg1/src-0-ccc3e7711d33.webp",
+      "./assets/views/prg1/src-1-9f969b53ba9a.webp"
+    ],
+    "shape": [
+      "M0.0 78.4 33.6 68.0 64.0 80.0 120.0 81.6 131.2 72.0 161.6 82.4 168.0 38.4 177.6 18.4 188.0 56.0 201.6 56.0 211.2 14.4 223.2 38.4 224.8 87.2 265.6 84.0 320.0 64.0 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Church of Our Lady before Týn",
+      "Staroměstské náměstí",
+      "206 127 209 54 216 53 222 20 229 50 235 53 234 79 243 56 252 78 252 53 259 49 265 15 271 49 280 54 282 125",
+      true
+    ],
+    "story": "The church seems to rise directly out of the painted houses on the square. Look for the smaller spires ringing each tower."
+  },
+  "prg2": {
+    "id": "prg",
+    "name": "Malá Strana",
+    "thumb": "./assets/views/prg2/thumb-cb189b567395.webp",
+    "src": [
+      "./assets/views/prg2/src-0-553dde221fe4.webp",
+      "./assets/views/prg2/src-1-3b77e655213d.webp"
+    ],
+    "shape": [
+      "M0.0 67.2 50.4 67.2 56.0 53.6 76.8 36.8 93.6 44.0 103.2 51.2 109.6 16.8 120.8 67.2 320.0 62.4 320.0 180.0 0.0 180.0Z",
+      "M195.2 107.2 320.0 105.6 320.0 125.6 239.2 116.0Z",
+      270
+    ],
+    "mark": [
+      "St. Nicholas Church",
+      "Malostranské náměstí",
+      "65 125 65 75 75 58 90 51 97 9 106 50 127 70 128 41 137 17 149 46 153 141 161 164 161 205 56 205 56 144",
+      true
+    ],
+    "story": "Look across the copper dome toward the river. The roofs step down the hillside to Charles Bridge and the towers of the Old Town."
+  },
+  "tyo1": {
+    "id": "tyo",
+    "name": "Shibuya Crossing",
+    "thumb": "./assets/views/tyo1/thumb-89dbf55d695c.webp",
+    "src": [
+      "./assets/views/tyo1/src-0-f306a4a37dad.webp",
+      "./assets/views/tyo1/src-1-ba97aaaf2e83.webp"
+    ],
+    "shape": [
+      "M0.0 0.0 60.0 26.4 60.8 48.0 88.0 54.4 96.8 76.8 116.0 66.4 116.8 42.4 167.2 42.4 168.0 65.6 184.0 60.8 192.8 16.8 253.6 4.0 269.6 22.4 269.6 48.8 320.0 40.0 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Shibuya Scramble Crossing",
+      "Dogenzaka, Shibuya",
+      "105 163 168 145 224 155 274 176 239 219 169 206 121 214",
+      true
+    ],
+    "story": "Follow the diagonal stripes across the intersection. From this angle the crossing gathers several streams of pedestrians under a wall of screens."
+  },
+  "tyo2": {
+    "id": "tyo",
+    "name": "Sumida River",
+    "thumb": "./assets/views/tyo2/thumb-683327dc0c58.webp",
+    "src": [
+      "./assets/views/tyo2/src-0-58492bf2fa7f.webp",
+      "./assets/views/tyo2/src-1-27a641de8e4f.webp"
+    ],
+    "shape": [
+      "M0.0 116.0 139.2 108.0 148.0 86.4 151.2 7.2 157.6 104.8 168.0 76.8 180.0 80.0 180.8 44.0 212.0 33.6 224.8 43.2 224.8 76.0 240.0 53.6 281.6 45.6 282.4 102.4 320.0 95.2 320.0 180.0 0.0 180.0Z",
+      "M70.4 134.4 320.0 131.2 320.0 180.0 163.2 180.0Z",
+      270
+    ],
+    "mark": [
+      "Tokyo Skytree",
+      "1-1-2 Oshiage, Sumida",
+      "180 134 185 79 182 62 186 43 189 7 193 44 197 64 194 79 199 134",
+      true
+    ],
+    "story": "Find the slim tower behind the red bridge. Its pale lattice and stacked observation decks stand apart from the broad gold facade next door."
+  },
+  "lon1": {
+    "id": "lon",
+    "name": "Westminster",
+    "thumb": "./assets/views/lon1/thumb-76d33b82f2ba.webp",
+    "src": [
+      "./assets/views/lon1/src-0-b56026185981.webp",
+      "./assets/views/lon1/src-1-1ecf42a768f5.webp"
+    ],
+    "shape": [
+      "M0.0 80.0 68.8 67.2 77.6 35.2 88.0 68.0 125.6 50.4 142.4 73.6 205.6 67.2 211.2 79.2 218.4 19.2 225.6 91.2 260.8 68.0 320.0 69.6 320.0 180.0 0.0 180.0Z",
+      "M16.0 101.6 228.8 102.4 296.8 120.0 284.8 136.8 11.2 119.2Z",
+      270
+    ],
+    "mark": [
+      "Elizabeth Tower",
+      "Palace of Westminster, Westminster",
+      "262 122 265 70 263 57 270 38 273 21 277 40 281 56 279 72 281 123",
+      true
+    ],
+    "story": "The clock tower marks the end of the long riverside facade. Notice how the smaller pinnacles echo the outline of the roof above the clock."
+  },
+  "lon2": {
+    "id": "lon",
+    "name": "St Paul’s",
+    "thumb": "./assets/views/lon2/thumb-081f700163eb.webp",
+    "src": [
+      "./assets/views/lon2/src-0-ac2fc27ec87e.webp",
+      "./assets/views/lon2/src-1-a01796bd2bef.webp"
+    ],
+    "shape": [
+      "M0.0 80.0 84.0 84.0 92.8 46.4 102.4 80.8 136.0 80.8 139.2 55.2 161.6 6.4 184.8 55.2 187.2 81.6 320.0 70.4 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "St Paul’s Cathedral",
+      "St Paul’s Churchyard",
+      "172 145 173 71 182 60 188 43 198 35 202 6 208 37 222 49 232 72 236 146",
+      true
+    ],
+    "story": "The rails of the Millennium Bridge draw your eye toward the cathedral. Look for the smaller tower set against the dome on the left."
+  },
+  "syd1": {
+    "id": "syd",
+    "name": "Circular Quay",
+    "thumb": "./assets/views/syd1/thumb-3eeed3033baa.webp",
+    "src": [
+      "./assets/views/syd1/src-0-0b5ad54f7328.webp",
+      "./assets/views/syd1/src-1-785339874668.webp"
+    ],
+    "shape": [
+      "M0.0 18.4 10.4 42.4 50.4 30.4 62.4 31.2 35.2 92.0 142.4 89.6 188.8 92.0 320.0 97.6 320.0 180.0 0.0 180.0Z",
+      "M45.6 124.0 320.0 115.2 320.0 170.4 153.6 145.6 44.8 139.2Z",
+      270
+    ],
+    "mark": [
+      "Sydney Opera House",
+      "Bennelong Point",
+      "0 23 11 52 40 42 67 37 78 39 45 116 56 154 0 154",
+      true
+    ],
+    "story": "Here the edge of a single sail fills the left side of the frame. Across the harbour the immense arch of the bridge makes a second curve."
+  },
+  "syd2": {
+    "id": "syd",
+    "name": "Bondi Icebergs",
+    "thumb": "./assets/views/syd2/thumb-eb0efd48c365.webp",
+    "src": [
+      "./assets/views/syd2/src-0-793851f34b45.webp",
+      "./assets/views/syd2/src-1-62fd012dfcf4.webp"
+    ],
+    "shape": [
+      "M0.0 40.8 320.0 57.6 320.0 180.0 0.0 180.0Z",
+      "M43.2 90.4 197.6 64.0 320.0 63.2 320.0 180.0 42.4 180.0Z",
+      270
+    ],
+    "mark": [
+      "Bondi Icebergs",
+      "1 Notts Avenue, Bondi Beach",
+      "11 172 94 147 138 149 399 219 399 225 58 225",
+      true
+    ],
+    "story": "The straight walls of the ocean pool cut across the curling surf. Beyond the white water the beach sweeps back toward the headland."
+  },
+  "akl1": {
+    "id": "akl",
+    "name": "Viaduct Harbour",
+    "thumb": "./assets/views/akl1/thumb-0118d3a05fe6.webp",
+    "src": [
+      "./assets/views/akl1/src-0-e69b095fe263.webp",
+      "./assets/views/akl1/src-1-5587e645c754.webp"
+    ],
+    "shape": [
+      "M0.0 68.8 62.4 80.0 63.2 60.8 77.6 60.8 80.0 82.4 113.6 61.6 123.2 60.8 128.0 79.2 147.2 66.4 172.0 88.0 220.8 82.4 227.2 9.6 233.6 86.4 320.0 88.8 320.0 180.0 0.0 180.0Z",
+      "M52.8 124.0 320.0 125.6 320.0 180.0 95.2 180.0Z",
+      270
+    ],
+    "mark": [
+      "Sky Tower",
+      "Victoria Street West and Federal Street",
+      "281 112 280 58 275 50 280 43 284 5 288 42 293 50 288 58 287 112",
+      true
+    ],
+    "story": "The antenna looks almost like another mast from this angle. Follow it down to the observation decks to pick it out from the marina."
+  },
+  "ath1": {
+    "id": "ath",
+    "name": "Monastiraki",
+    "thumb": "./assets/views/ath1/thumb-134313bb1964.webp",
+    "src": [
+      "./assets/views/ath1/src-0-33fcf47d802f.webp",
+      "./assets/views/ath1/src-1-0325707494bc.webp"
+    ],
+    "shape": [
+      "M0.0 81.6 107.2 68.0 111.2 52.8 176.0 44.0 180.0 38.4 212.8 40.8 218.4 48.8 258.4 51.2 275.2 68.8 320.0 72.8 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Parthenon",
+      "Acropolis of Athens",
+      "221 63 221 51 234 48 266 52 266 64",
+      true
+    ],
+    "story": "Look above the market square and the tiled roofs. The pale row of columns perched on the ridge catches the sky between the trees."
+  },
+  "aus1": {
+    "id": "aus",
+    "name": "Congress Avenue",
+    "thumb": "./assets/views/aus1/thumb-8777e6ab6610.webp",
+    "src": [
+      "./assets/views/aus1/src-0-bff10e697cf0.webp",
+      "./assets/views/aus1/src-1-2d3a446a58e3.webp"
+    ],
+    "shape": [
+      "M0.0 0.0 87.2 0.0 87.2 17.6 112.8 17.6 113.6 96.0 132.8 95.2 166.4 16.0 198.4 95.2 232.0 95.2 240.0 0.0 320.0 0.0 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Texas State Capitol",
+      "1100 Congress Avenue",
+      "166 151 168 112 184 108 184 75 192 69 196 47 205 39 208 17 213 40 222 52 225 69 232 76 232 108 248 112 249 151",
+      true
+    ],
+    "story": "The avenue frames the dome almost symmetrically. Follow the lane markings to the central arch, then up through the tiers of columns."
+  },
+  "ber1": {
+    "id": "ber",
+    "name": "Pariser Platz",
+    "thumb": "./assets/views/ber1/thumb-33507dfe22b0.webp",
+    "src": [
+      "./assets/views/ber1/src-0-d12e6ce9f06a.webp",
+      "./assets/views/ber1/src-1-629abbf620e0.webp"
+    ],
+    "shape": [
+      "M0.0 72.8 37.6 69.6 37.6 89.6 80.0 89.6 80.0 48.0 240.0 47.2 242.4 92.8 288.8 90.4 289.6 68.8 320.0 49.6 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Brandenburg Gate",
+      "Pariser Platz",
+      "93 73 106 71 102 59 168 57 174 39 196 35 202 13 210 29 230 37 234 57 302 59 295 71 310 74 300 87 300 178 281 178 281 99 122 99 122 179 101 179 101 88",
+      true
+    ],
+    "story": "Look above the broad lintel for the chariot. The columns below divide the view down the avenue into a series of narrow frames."
+  },
+  "bjs1": {
+    "id": "bjs",
+    "name": "Jingshan Hill",
+    "thumb": "./assets/views/bjs1/thumb-5748820968c4.webp",
+    "src": [
+      "./assets/views/bjs1/src-0-33fd50c079fc.webp",
+      "./assets/views/bjs1/src-1-8fa8dcd2ea07.webp"
+    ],
+    "shape": [
+      "M0.0 61.6 320.0 60.8 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Forbidden City",
+      "4 Jingshan Front Street",
+      "139 152 142 140 159 136 159 121 148 117 180 99 188 80 215 80 227 101 253 117 240 122 240 137 259 143 260 153",
+      true
+    ],
+    "story": "From the hill the palace roofs form a series of nested rectangles. Look along the central axis to see the repetition disappear into the distance."
+  },
+  "bna1": {
+    "id": "bna",
+    "name": "Lower Broadway",
+    "thumb": "./assets/views/bna1/thumb-0e2a96ee074f.webp",
+    "src": [
+      "./assets/views/bna1/src-0-43bb9a5c54c2.webp",
+      "./assets/views/bna1/src-1-b3b1e6225287.webp"
+    ],
+    "shape": [
+      "M0.0 0.0 68.0 0.0 78.4 100.8 112.0 70.4 132.8 71.2 146.4 84.8 150.4 35.2 178.4 33.6 183.2 92.0 320.0 37.6 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "AT&T Building",
+      "333 Commerce Street",
+      "184 121 186 52 190 10 193 34 221 34 224 12 228 52 229 110",
+      true
+    ],
+    "story": "Two antennae and a recessed roof give this tower its distinctive silhouette. The signs over Broadway repeat its vertical lines at street level."
+  },
+  "chi1": {
+    "id": "chi",
+    "name": "Chicago Riverwalk",
+    "thumb": "./assets/views/chi1/thumb-b152fccd4782.webp",
+    "src": [
+      "./assets/views/chi1/src-0-a275ab254c96.webp",
+      "./assets/views/chi1/src-1-6a41a458272b.webp"
+    ],
+    "shape": [
+      "M0.0 0.0 76.8 0.0 76.8 52.0 94.4 52.8 95.2 23.2 109.6 23.2 119.2 75.2 134.4 76.0 138.4 100.8 155.2 72.0 172.8 76.0 177.6 26.4 202.4 20.0 209.6 28.8 213.6 12.8 234.4 4.8 251.2 13.6 251.2 36.8 268.8 36.0 269.6 0.0 320.0 0.0 320.0 180.0 0.0 180.0Z",
+      "M0.0 162.4 117.6 136.0 185.6 136.0 320.0 156.0 320.0 180.0 0.0 180.0Z",
+      270
+    ],
+    "mark": [
+      "Marina City",
+      "300 N State Street",
+      "220 154 220 37 230 30 240 22 256 30 262 37 264 20 282 9 297 7 310 14 313 23 313 133 293 136 293 151",
+      true
+    ],
+    "story": "The scalloped balconies of these two towers stand out against the rectangular glass facades around them. Look below the balconies for the open parking levels."
+  },
+  "clt1": {
+    "id": "clt",
+    "name": "Romare Bearden Park",
+    "thumb": "./assets/views/clt1/thumb-7ff2dcbcc4ca.webp",
+    "src": [
+      "./assets/views/clt1/src-0-d27ef67cdad4.webp",
+      "./assets/views/clt1/src-1-0f75bdb73681.webp"
+    ],
+    "shape": [
+      "M0.0 88.0 52.8 100.0 53.6 60.8 73.6 60.8 73.6 88.8 98.4 78.4 144.0 80.0 154.4 92.8 158.4 28.8 171.2 6.4 185.6 39.2 188.0 85.6 207.2 61.6 229.6 64.8 232.8 97.6 248.0 64.0 276.0 64.0 320.0 80.0 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Bank of America Corporate Center",
+      "100 N Tryon Street",
+      "192 135 193 70 198 61 199 35 207 17 214 8 224 19 232 46 235 134",
+      true
+    ],
+    "story": "Look across the fountains for the tallest tower. Each setback narrows its outline until the ribbed crown stands alone against the sky."
+  },
+  "col1": {
+    "id": "col",
+    "name": "Ohio Statehouse",
+    "thumb": "./assets/views/col1/thumb-f361c515fc4e.webp",
+    "src": [
+      "./assets/views/col1/src-0-14bcbb887fd6.webp",
+      "./assets/views/col1/src-1-1eee4247b670.webp"
+    ],
+    "shape": [
+      "M0.0 56.8 37.6 50.4 64.0 35.2 92.0 35.2 97.6 73.6 131.2 73.6 131.2 36.0 185.6 35.2 187.2 72.8 244.8 72.8 252.0 34.4 258.4 74.4 280.8 61.6 280.8 28.8 320.0 28.0 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Ohio Statehouse",
+      "1 Capitol Square",
+      "50 94 148 91 165 80 165 46 198 38 234 45 234 80 249 91 356 94 356 157 51 157",
+      true
+    ],
+    "story": "The round drum above the columned entry has a nearly flat top. Compare that long horizontal roof with the towers rising behind it."
+  },
+  "dal1": {
+    "id": "dal",
+    "name": "Trinity Overlook",
+    "thumb": "./assets/views/dal1/thumb-fb196a78e8d1.webp",
+    "src": [
+      "./assets/views/dal1/src-0-a1e529dcb5a4.webp",
+      "./assets/views/dal1/src-1-10b9a08d972c.webp"
+    ],
+    "shape": [
+      "M0.0 104.0 58.4 97.6 67.2 71.2 75.2 97.6 112.8 71.2 141.6 94.4 210.4 76.0 216.8 60.8 234.4 80.8 238.4 46.4 248.8 46.4 249.6 96.0 320.0 93.6 320.0 180.0 0.0 180.0Z",
+      "M88.0 127.2 124.0 126.4 320.0 161.6 320.0 180.0 248.0 180.0Z",
+      270
+    ],
+    "mark": [
+      "Margaret Hunt Hill Bridge",
+      "Woodall Rodgers Freeway at Trinity River",
+      "36 134 36 129 163 127 175 47 184 16 190 10 197 13 208 41 219 127 362 127 362 134 215 134 204 42 191 13 181 34 168 134",
+      true
+    ],
+    "story": "Thin cables radiate from the white arch like a fan. Follow them toward the roadway to see how much of the crossing the single arch spans."
+  },
+  "dxb1": {
+    "id": "dxb",
+    "name": "Dubai Marina",
+    "thumb": "./assets/views/dxb1/thumb-7f83b91ea233.webp",
+    "src": [
+      "./assets/views/dxb1/src-0-16a6c24efacd.webp",
+      "./assets/views/dxb1/src-1-56027de8119a.webp"
+    ],
+    "shape": [
+      "M0.0 0.0 62.4 0.0 62.4 47.2 92.0 66.4 100.8 122.4 112.8 123.2 112.8 17.6 132.8 17.6 132.0 123.2 159.2 123.2 159.2 73.6 180.0 56.8 195.2 63.2 216.0 27.2 230.4 68.0 256.0 37.6 269.6 69.6 279.2 28.8 320.0 44.0 320.0 180.0 0.0 180.0Z",
+      "M88.0 129.6 320.0 126.4 320.0 180.0 168.8 180.0Z",
+      270
+    ],
+    "mark": [
+      "Cayan Tower",
+      "Dubai Marina",
+      "140 157 145 82 140 23 150 14 167 20 159 91 162 157",
+      true
+    ],
+    "story": "Trace one edge of the twisting tower from the marina to the top. The facade that faces the water gradually turns away from it."
+  },
+  "edi1": {
+    "id": "edi",
+    "name": "Victoria Street",
+    "thumb": "./assets/views/edi1/thumb-43ac1ef9933a.webp",
+    "src": [
+      "./assets/views/edi1/src-0-4d831270608e.webp",
+      "./assets/views/edi1/src-1-72c6098a7330.webp"
+    ],
+    "shape": [
+      "M0.0 0.0 148.0 0.0 196.0 48.0 214.4 72.8 256.0 68.0 280.8 14.4 320.0 14.4 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Victoria Street",
+      "Victoria Street, Old Town",
+      "115 168 142 134 212 124 283 128 284 157 230 180 197 210 132 225",
+      true
+    ],
+    "story": "The brightly painted shops curve below the upper terrace. Follow the rail to see how the street changes level along the hillside."
+  },
+  "fw1": {
+    "id": "fw",
+    "name": "Stockyards",
+    "thumb": "./assets/views/fw1/thumb-ab97d7fb213c.webp",
+    "src": [
+      "./assets/views/fw1/src-0-05137397d16e.webp",
+      "./assets/views/fw1/src-1-d81396650e46.webp"
+    ],
+    "shape": [
+      "M0.0 42.4 24.0 51.2 98.4 92.8 147.2 116.0 197.6 100.8 266.4 90.4 320.0 56.0 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Fort Worth Stockyards",
+      "East Exchange Avenue",
+      "19 196 21 55 17 46 37 25 57 46 52 61 88 60 201 42 330 61 348 61 345 44 363 25 382 45 377 58 382 197 349 197 349 84 52 84 54 196",
+      true
+    ],
+    "story": "Two brick piers frame the street. Look through the gateway for the old storefronts and the elevated water tank beyond them."
+  },
+  "gva1": {
+    "id": "gva",
+    "name": "Mont-Blanc Bridge",
+    "thumb": "./assets/views/gva1/thumb-072061afda27.webp",
+    "src": [
+      "./assets/views/gva1/src-0-29e456cccab1.webp",
+      "./assets/views/gva1/src-1-eec57dcf1336.webp"
+    ],
+    "shape": [
+      "M0.0 64.8 68.0 52.8 107.2 85.6 320.0 66.4 320.0 180.0 0.0 180.0Z",
+      "M80.0 113.6 320.0 108.8 320.0 180.0 162.4 180.0Z",
+      270
+    ],
+    "mark": [
+      "Jet d’Eau",
+      "Quai Gustave-Ador",
+      "211 120 211 45 217 51 237 120",
+      true
+    ],
+    "story": "The fountain rises behind the line of flags on the bridge. Look for the mist trailing away from the narrow column of water."
+  },
+  "hou1": {
+    "id": "hou",
+    "name": "Buffalo Bayou",
+    "thumb": "./assets/views/hou1/thumb-0893084e5610.webp",
+    "src": [
+      "./assets/views/hou1/src-0-241a8baf8be6.webp",
+      "./assets/views/hou1/src-1-b7f5ab2cbf42.webp"
+    ],
+    "shape": [
+      "M0.0 73.6 70.4 86.4 97.6 44.0 113.6 48.0 121.6 92.8 144.0 78.4 144.8 49.6 159.2 49.6 162.4 76.8 166.4 29.6 180.0 29.6 182.4 54.4 200.0 36.8 210.4 44.0 215.2 77.6 252.0 37.6 272.0 42.4 320.0 73.6 320.0 180.0 0.0 180.0Z",
+      "M142.4 115.2 184.8 115.2 320.0 145.6 320.0 180.0 198.4 180.0Z",
+      270
+    ],
+    "mark": [
+      "Buffalo Bayou Park",
+      "Allen Parkway",
+      "171 140 181 132 237 131 245 138 242 145 230 144 230 153 226 153 226 143 181 143 181 149 176 149",
+      true
+    ],
+    "story": "The trail curves along the wooded banks toward the pedestrian crossing. Behind it the reflective towers mark the edge of downtown."
+  },
+  "ind1": {
+    "id": "ind",
+    "name": "Monument Circle",
+    "thumb": "./assets/views/ind1/thumb-f1e9572aca45.webp",
+    "src": [
+      "./assets/views/ind1/src-0-47734bee827f.webp",
+      "./assets/views/ind1/src-1-fc8f0dc5e648.webp"
+    ],
+    "shape": [
+      "M0.0 22.4 50.4 30.4 81.6 52.0 83.2 88.0 112.0 73.6 143.2 65.6 145.6 106.4 197.6 99.2 208.0 27.2 222.4 12.8 236.8 23.2 240.0 99.2 275.2 64.8 320.0 51.2 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Soldiers and Sailors Monument",
+      "Monument Circle",
+      "160 187 163 164 182 153 192 107 197 97 196 35 201 6 207 31 208 99 214 105 217 146 240 166 241 188",
+      true
+    ],
+    "story": "Look past the fountain to the figure on the column. The road wraps around the base, framing the monument on every approach."
+  },
+  "jax1": {
+    "id": "jax",
+    "name": "Southbank",
+    "thumb": "./assets/views/jax1/thumb-073ae56f2f3e.webp",
+    "src": [
+      "./assets/views/jax1/src-0-de4ab8647c98.webp",
+      "./assets/views/jax1/src-1-886aeb66165b.webp"
+    ],
+    "shape": [
+      "M0.0 87.2 35.2 95.2 36.0 61.6 61.6 59.2 64.0 88.0 94.4 71.2 102.4 47.2 111.2 39.2 119.2 45.6 121.6 86.4 136.8 85.6 137.6 40.0 162.4 40.0 164.8 88.0 224.0 94.4 320.0 90.4 320.0 180.0 0.0 180.0Z",
+      "M0.0 107.2 320.0 107.2 320.0 129.6 0.0 130.4Z",
+      270
+    ],
+    "mark": [
+      "Main Street Bridge",
+      "Main Street at St. Johns River",
+      "234 128 235 121 266 110 266 80 280 80 280 106 324 102 324 61 344 61 344 102 400 114 400 125 346 121 346 135 324 135 324 119 281 121 279 133 265 133 265 123",
+      true
+    ],
+    "story": "The blue trusses span the river just beyond the fountain. Look for the two taller steel frames rising above the bridge deck."
+  },
+  "la1": {
+    "id": "la",
+    "name": "Santa Monica Pier",
+    "thumb": "./assets/views/la1/thumb-88f98ec91cac.webp",
+    "src": [
+      "./assets/views/la1/src-0-f80792bb2d66.webp",
+      "./assets/views/la1/src-1-1fa11f315d80.webp"
+    ],
+    "shape": [
+      "M0.0 59.2 96.0 60.0 208.0 75.2 320.0 76.8 320.0 180.0 0.0 180.0Z",
+      "M64.8 77.6 320.0 76.8 320.0 112.8 205.6 101.6Z",
+      270
+    ],
+    "mark": [
+      "Santa Monica Pier",
+      "200 Santa Monica Pier, Santa Monica",
+      "147 123 147 111 176 106 201 110 217 108 219 92 229 85 240 91 244 110 319 110 327 103 364 104 376 119 376 122",
+      true
+    ],
+    "story": "Look for the Ferris wheel on the deck. The long line of wooden pilings casts a narrow shadow across the Pacific beyond the sand."
+  },
+  "lis1": {
+    "id": "lis",
+    "name": "Praça do Comércio",
+    "thumb": "./assets/views/lis1/thumb-74a214f7785f.webp",
+    "src": [
+      "./assets/views/lis1/src-0-966686419c26.webp",
+      "./assets/views/lis1/src-1-809456250358.webp"
+    ],
+    "shape": [
+      "M0.0 62.4 100.0 62.4 107.2 41.6 131.2 25.6 152.0 43.2 159.2 62.4 240.0 63.2 320.0 33.6 320.0 180.0 0.0 180.0Z",
+      "M0.0 156.8 320.0 153.6 320.0 180.0 0.0 180.0Z",
+      270
+    ],
+    "mark": [
+      "Rua Augusta Arch",
+      "Praça do Comércio",
+      "123 128 123 80 135 54 148 53 164 32 178 52 189 53 201 80 201 127 179 127 179 90 165 79 149 89 149 128",
+      true
+    ],
+    "story": "The stone arch interrupts the long yellow arcade. From the water the two columns frame the approach to the square and its equestrian statue."
+  },
+  "okc1": {
+    "id": "okc",
+    "name": "Bricktown Canal",
+    "thumb": "./assets/views/okc1/thumb-11df68dfb22b.webp",
+    "src": [
+      "./assets/views/okc1/src-0-24b2ef9b3919.webp",
+      "./assets/views/okc1/src-1-bf11278c53bd.webp"
+    ],
+    "shape": [
+      "M0.0 0.0 77.6 0.0 92.8 28.0 124.8 28.0 128.0 60.8 138.4 42.4 154.4 42.4 160.0 66.4 195.2 67.2 196.8 10.4 216.8 6.4 219.2 72.0 256.0 35.2 320.0 32.8 320.0 180.0 0.0 180.0Z",
+      "M138.4 115.2 182.4 114.4 320.0 142.4 320.0 180.0 118.4 180.0Z",
+      270
+    ],
+    "mark": [
+      "Bricktown Canal",
+      "Bricktown, Oklahoma City",
+      "166 136 173 111 201 106 247 109 291 124 292 135",
+      true
+    ],
+    "story": "Find the small footbridge just above the water taxi. Its steel frame joins the two paths that follow the canal between the warehouses."
+  },
+  "par1": {
+    "id": "par",
+    "name": "Pont de la Tournelle",
+    "thumb": "./assets/views/par1/thumb-69255fa5b076.webp",
+    "src": [
+      "./assets/views/par1/src-0-f36577b5c5d8.webp",
+      "./assets/views/par1/src-1-f190b2fce089.webp"
+    ],
+    "shape": [
+      "M0.0 97.6 88.8 108.8 152.0 96.0 155.2 48.8 171.2 48.0 176.0 62.4 212.0 60.0 248.0 49.6 268.0 74.4 320.0 88.8 320.0 180.0 0.0 180.0Z",
+      "M60.8 124.0 88.0 123.2 320.0 165.6 320.0 180.0 52.0 180.0Z",
+      270
+    ],
+    "mark": [
+      "Notre-Dame de Paris",
+      "6 Parvis Notre-Dame",
+      "190 134 191 63 211 59 218 72 224 62 244 70 261 77 267 10 272 77 311 62 328 84 361 115 325 119 308 94 243 92 222 126",
+      true
+    ],
+    "story": "From the Seine the cathedral’s eastern end faces you. Look for the flying buttresses reaching out over the trees below the spire."
+  },
+  "phl1": {
+    "id": "phl",
+    "name": "Museum steps",
+    "thumb": "./assets/views/phl1/thumb-09aaad325b67.webp",
+    "src": [
+      "./assets/views/phl1/src-0-ae8df72c927d.webp",
+      "./assets/views/phl1/src-1-3e7b11db1416.webp"
+    ],
+    "shape": [
+      "M0.0 53.6 92.0 64.0 144.0 61.6 171.2 69.6 179.2 7.2 192.0 8.0 196.0 49.6 208.0 57.6 221.6 25.6 232.0 35.2 238.4 64.8 264.0 52.8 280.0 36.0 320.0 48.0 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Washington Monument Fountain",
+      "Eakins Oval",
+      "185 155 189 142 208 128 215 104 224 105 227 131 244 146 245 156",
+      true
+    ],
+    "story": "From the museum steps, the monument anchors the view down Benjamin Franklin Parkway. Look for the traffic lanes looping around the oval."
+  },
+  "phx1": {
+    "id": "phx",
+    "name": "Papago Park",
+    "thumb": "./assets/views/phx1/thumb-940d7fc9079c.webp",
+    "src": [
+      "./assets/views/phx1/src-0-bbcc3dff947d.webp",
+      "./assets/views/phx1/src-1-25befe0d73c7.webp"
+    ],
+    "shape": [
+      "M0.0 5.6 18.4 4.0 49.6 36.0 58.4 62.4 146.4 52.0 208.8 50.4 320.0 61.6 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Papago Park",
+      "625 N Galvin Parkway",
+      "325 88 337 115 336 67 345 64 352 103 355 27 363 19 369 28 369 98 378 76 386 76 389 86 373 137 367 139 367 225 351 225 350 136",
+      true
+    ],
+    "story": "The saguaro in the foreground makes the towers seem tiny. Behind the city another ridge closes the far side of the valley."
+  },
+  "rom1": {
+    "id": "rom",
+    "name": "Colosseum",
+    "thumb": "./assets/views/rom1/thumb-c0be08af8191.webp",
+    "src": [
+      "./assets/views/rom1/src-0-d8a803f63063.webp",
+      "./assets/views/rom1/src-1-45dc72269f5e.webp"
+    ],
+    "shape": [
+      "M0.0 72.8 89.6 91.2 93.6 44.8 116.0 28.8 152.8 18.4 177.6 78.4 205.6 77.6 209.6 67.2 281.6 76.0 284.8 98.4 320.0 92.8 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Colosseum",
+      "Piazza del Colosseo",
+      "112 127 116 59 145 37 192 23 222 96 259 96 262 84 302 87 353 96 356 169 283 180 198 182 143 177 141 135",
+      true
+    ],
+    "story": "The break in the outer wall reveals a second row of arches behind it. Follow the curved tiers to see the shape of the amphitheatre."
+  },
+  "sa1": {
+    "id": "sa",
+    "name": "River Walk",
+    "thumb": "./assets/views/sa1/thumb-9f866e41e332.webp",
+    "src": [
+      "./assets/views/sa1/src-0-de28ac43c60c.webp",
+      "./assets/views/sa1/src-1-8a8a82138a3a.webp"
+    ],
+    "shape": [
+      "M0.0 40.0 203.2 34.4 228.0 62.4 256.0 41.6 320.0 27.2 320.0 180.0 0.0 180.0Z",
+      "M196.8 105.6 247.2 105.6 320.0 131.2 320.0 180.0 176.0 180.0 96.0 147.2Z",
+      270
+    ],
+    "mark": [
+      "San Antonio River Walk",
+      "Paseo del Rio",
+      "237 132 242 116 266 102 290 99 315 105 341 121 340 134 318 121 297 112 276 112 259 119 247 134",
+      true
+    ],
+    "story": "At river level the bridge arches over the boat route. The paths on either side pass under a canopy of cypress branches and cafe umbrellas."
+  },
+  "sd1": {
+    "id": "sd",
+    "name": "Balboa Park",
+    "thumb": "./assets/views/sd1/thumb-abff4700c4a0.webp",
+    "src": [
+      "./assets/views/sd1/src-0-e8377370150d.webp",
+      "./assets/views/sd1/src-1-d31a48a6ec7c.webp"
+    ],
+    "shape": [
+      "M0.0 25.6 28.8 26.4 60.0 48.8 132.0 53.6 173.6 19.2 221.6 52.8 253.6 43.2 320.0 34.4 320.0 180.0 0.0 180.0Z",
+      "M0.0 139.2 125.6 116.0 205.6 116.0 320.0 136.8 320.0 180.0 0.0 180.0Z",
+      270
+    ],
+    "mark": [
+      "Botanical Building",
+      "1549 El Prado, Balboa Park",
+      "76 131 80 66 161 66 178 50 205 40 217 12 231 39 256 50 277 67 379 67 380 132",
+      true
+    ],
+    "story": "Rows of thin slats bend around the central dome. The pond below mirrors the arch and the palms that frame it."
+  },
+  "sea1": {
+    "id": "sea",
+    "name": "Pike Place",
+    "thumb": "./assets/views/sea1/thumb-e983f7d18c17.webp",
+    "src": [
+      "./assets/views/sea1/src-0-5d16b6422926.webp",
+      "./assets/views/sea1/src-1-6503983db2a0.webp"
+    ],
+    "shape": [
+      "M0.0 0.0 107.2 0.0 107.2 48.0 223.2 96.0 300.8 88.8 304.8 36.8 320.0 12.0 320.0 180.0 0.0 180.0Z",
+      "M226.4 112.8 292.8 112.8 292.8 124.0 226.4 124.0Z",
+      270
+    ],
+    "mark": [
+      "Pike Place Market",
+      "85 Pike Street",
+      "177 79 178 54 190 54 190 26 325 16 321 39 336 58 322 82 321 107 210 107 201 81",
+      true
+    ],
+    "story": "The red letters and round clock mark the entrance to the market. Beyond the flower stalls the street opens onto Elliott Bay."
+  },
+  "sf1": {
+    "id": "sf",
+    "name": "Battery Spencer",
+    "thumb": "./assets/views/sf1/thumb-aa914acad9c1.webp",
+    "src": [
+      "./assets/views/sf1/src-0-f90a9fce5029.webp",
+      "./assets/views/sf1/src-1-6f7edf1a752c.webp"
+    ],
+    "shape": [
+      "M0.0 86.4 116.0 84.8 121.6 9.6 141.6 7.2 147.2 90.4 230.4 76.0 320.0 80.0 320.0 180.0 0.0 180.0Z",
+      "M0.0 92.8 320.0 95.2 320.0 180.0 196.0 180.0 0.0 132.8Z",
+      270
+    ],
+    "mark": [
+      "Golden Gate Bridge",
+      "Battery Spencer, Conzelman Road, Marin Headlands",
+      "148 174 150 16 176 6 181 12 184 201 175 197 172 139 161 139 158 174",
+      true
+    ],
+    "story": "The closest tower fills the frame from top to bottom. Follow the deck toward San Francisco and compare the size of the second tower."
+  },
+  "sin1": {
+    "id": "sin",
+    "name": "Supertree Grove",
+    "thumb": "./assets/views/sin1/thumb-5a9b3f1dc4b4.webp",
+    "src": [
+      "./assets/views/sin1/src-0-38aa1637a20b.webp",
+      "./assets/views/sin1/src-1-04e6363e7190.webp"
+    ],
+    "shape": [
+      "M0.0 83.2 68.0 97.6 125.6 92.0 146.4 52.0 160.8 84.8 195.2 80.8 196.0 56.8 288.0 45.6 293.6 96.8 320.0 100.0 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "Supertree Grove",
+      "18 Marina Gardens Drive",
+      "151 185 160 79 148 53 122 39 94 32 142 19 185 18 224 24 238 38 208 51 196 76 203 175",
+      true
+    ],
+    "story": "Follow the walkway to where it curves around a planted trunk. The branches spread out into a broad canopy high above the gardens."
+  },
+  "sj1": {
+    "id": "sj",
+    "name": "Plaza de César Chávez",
+    "thumb": "./assets/views/sj1/thumb-cb0d9acb58ab.webp",
+    "src": [
+      "./assets/views/sj1/src-0-7494d2e6be86.webp",
+      "./assets/views/sj1/src-1-01a5a9dfd0a5.webp"
+    ],
+    "shape": [
+      "M0.0 60.8 92.0 77.6 94.4 42.4 120.8 32.0 149.6 47.2 152.0 63.2 276.0 61.6 320.0 51.2 320.0 180.0 0.0 180.0Z",
+      "",
+      270
+    ],
+    "mark": [
+      "The Tech Interactive",
+      "201 S Market Street",
+      "116 158 118 53 147 40 165 41 188 57 188 83 344 78 344 162 187 162",
+      true
+    ],
+    "story": "Across the park fountains the museum entrance sits beside a peach-colored tower. Look up for a shallow dome just visible above the roof."
+  },
+  "van1": {
+    "id": "van",
+    "name": "False Creek",
+    "thumb": "./assets/views/van1/thumb-a52dbd78945f.webp",
+    "src": [
+      "./assets/views/van1/src-0-2f4cc6379a03.webp",
+      "./assets/views/van1/src-1-f001b2179609.webp"
+    ],
+    "shape": [
+      "M0.0 68.8 96.0 49.6 192.8 56.0 224.8 40.0 243.2 42.4 272.8 28.8 297.6 34.4 320.0 68.8 320.0 180.0 0.0 180.0Z",
+      "M43.2 100.0 320.0 107.2 320.0 180.0 196.0 180.0Z",
+      270
+    ],
+    "mark": [
+      "Science World",
+      "1455 Quebec Street",
+      "307 90 305 75 310 55 325 41 346 36 364 40 382 54 387 76 380 92 374 97 314 97",
+      true
+    ],
+    "story": "The silvery sphere beside False Creek is made up of small triangles. Notice how each facet reflects a slightly different part of the sky."
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "nyc": {
+    "name": "New York",
+    "state": "New York",
+    "abbr": "NY",
+    "thumb": "./assets/cities/nyc/thumb-11e3b3b8f6d8.jpg",
+    "frames": [
+      "./assets/cities/nyc/frames-0-ac8dced541cc.webp",
+      "./assets/cities/nyc/frames-1-c4384cf6f262.webp",
+      "./assets/cities/nyc/frames-2-c4bd23dab624.webp",
+      "./assets/cities/nyc/frames-3-5a4fab4a6b61.webp"
+    ]
+  },
+  "la": {
+    "name": "Los Angeles",
+    "state": "California",
+    "abbr": "CA",
+    "thumb": "./assets/cities/la/thumb-c77b58b4f7a4.jpg",
+    "frames": [
+      "./assets/cities/la/frames-0-d79b8746c6a9.webp",
+      "./assets/cities/la/frames-1-dcd80689d086.webp",
+      "./assets/cities/la/frames-2-be15915e5835.webp",
+      "./assets/cities/la/frames-3-e1f22a91dc5d.webp"
+    ]
+  },
+  "chi": {
+    "name": "Chicago",
+    "state": "Illinois",
+    "abbr": "IL",
+    "thumb": "./assets/cities/chi/thumb-7b41421bddcf.jpg",
+    "frames": [
+      "./assets/cities/chi/frames-0-cebff84f07ef.webp",
+      "./assets/cities/chi/frames-1-5a115c34b9fb.webp",
+      "./assets/cities/chi/frames-2-957a05b4bce1.webp",
+      "./assets/cities/chi/frames-3-a80b4cdb1303.webp"
+    ]
+  },
+  "hou": {
+    "name": "Houston",
+    "state": "Texas",
+    "abbr": "TX",
+    "thumb": "./assets/cities/hou/thumb-9e02318a22f2.jpg",
+    "frames": [
+      "./assets/cities/hou/frames-0-8533508a2cd7.webp",
+      "./assets/cities/hou/frames-1-0531da68c900.webp",
+      "./assets/cities/hou/frames-2-49cfa6d543bc.webp",
+      "./assets/cities/hou/frames-3-5d26cbfb5329.webp"
+    ]
+  },
+  "phx": {
+    "name": "Phoenix",
+    "state": "Arizona",
+    "abbr": "AZ",
+    "thumb": "./assets/cities/phx/thumb-c8624af5a6af.jpg",
+    "frames": [
+      "./assets/cities/phx/frames-0-6b43a39be23f.webp",
+      "./assets/cities/phx/frames-1-4688c053f751.webp",
+      "./assets/cities/phx/frames-2-e88850f106a6.webp",
+      "./assets/cities/phx/frames-3-4a5fd93fdde8.webp"
+    ]
+  },
+  "phl": {
+    "name": "Philadelphia",
+    "state": "Pennsylvania",
+    "abbr": "PA",
+    "thumb": "./assets/cities/phl/thumb-4245ed65c39c.jpg",
+    "frames": [
+      "./assets/cities/phl/frames-0-360fc7768e88.webp",
+      "./assets/cities/phl/frames-1-0651f8fbad32.webp",
+      "./assets/cities/phl/frames-2-c0b30c770679.webp",
+      "./assets/cities/phl/frames-3-63d6c9053ff7.webp"
+    ]
+  },
+  "sa": {
+    "name": "San Antonio",
+    "state": "Texas",
+    "abbr": "TX",
+    "thumb": "./assets/cities/sa/thumb-15380dfc82db.jpg",
+    "frames": [
+      "./assets/cities/sa/frames-0-5439de85f162.webp",
+      "./assets/cities/sa/frames-1-b603ea1e1270.webp",
+      "./assets/cities/sa/frames-2-cd6bc80fbb48.webp",
+      "./assets/cities/sa/frames-3-233a79be01af.webp"
+    ]
+  },
+  "sd": {
+    "name": "San Diego",
+    "state": "California",
+    "abbr": "CA",
+    "thumb": "./assets/cities/sd/thumb-b685526e8268.jpg",
+    "frames": [
+      "./assets/cities/sd/frames-0-e812ff9a3413.webp",
+      "./assets/cities/sd/frames-1-bd74cd3a94b2.webp",
+      "./assets/cities/sd/frames-2-e536043671c4.webp",
+      "./assets/cities/sd/frames-3-b9aaaff132f1.webp"
+    ]
+  },
+  "dal": {
+    "name": "Dallas",
+    "state": "Texas",
+    "abbr": "TX",
+    "thumb": "./assets/cities/dal/thumb-c59f23c96f68.jpg",
+    "frames": [
+      "./assets/cities/dal/frames-0-431ac52e3d0a.webp",
+      "./assets/cities/dal/frames-1-30bdec679770.webp",
+      "./assets/cities/dal/frames-2-81c8f4030b7e.webp",
+      "./assets/cities/dal/frames-3-d1c076ccfb12.webp"
+    ]
+  },
+  "fw": {
+    "name": "Fort Worth",
+    "state": "Texas",
+    "abbr": "TX",
+    "thumb": "./assets/cities/fw/thumb-7d0e65ee9581.jpg",
+    "frames": [
+      "./assets/cities/fw/frames-0-f3f3046370dc.webp",
+      "./assets/cities/fw/frames-1-99e3cf0d3793.webp",
+      "./assets/cities/fw/frames-2-d43fac537fcd.webp",
+      "./assets/cities/fw/frames-3-eadd7069f2a2.webp"
+    ]
+  },
+  "jax": {
+    "name": "Jacksonville",
+    "state": "Florida",
+    "abbr": "FL",
+    "thumb": "./assets/cities/jax/thumb-63ac3e292ca6.jpg",
+    "frames": [
+      "./assets/cities/jax/frames-0-fdcf15b80222.webp",
+      "./assets/cities/jax/frames-1-45162880fcac.webp",
+      "./assets/cities/jax/frames-2-de71587526fb.webp",
+      "./assets/cities/jax/frames-3-230d361b666b.webp"
+    ]
+  },
+  "aus": {
+    "name": "Austin",
+    "state": "Texas",
+    "abbr": "TX",
+    "thumb": "./assets/cities/aus/thumb-272e5a5be591.jpg",
+    "frames": [
+      "./assets/cities/aus/frames-0-799f2bac43ee.webp",
+      "./assets/cities/aus/frames-1-c0244b9a9c5a.webp",
+      "./assets/cities/aus/frames-2-3435f9b185f6.webp",
+      "./assets/cities/aus/frames-3-625deef4fbab.webp"
+    ]
+  },
+  "sj": {
+    "name": "San Jose",
+    "state": "California",
+    "abbr": "CA",
+    "thumb": "./assets/cities/sj/thumb-4551b261b253.jpg",
+    "frames": [
+      "./assets/cities/sj/frames-0-6ca0eba81b10.webp",
+      "./assets/cities/sj/frames-1-c4cda8b64872.webp",
+      "./assets/cities/sj/frames-2-e0756276edbf.webp",
+      "./assets/cities/sj/frames-3-0a5c93e54c4f.webp"
+    ]
+  },
+  "clt": {
+    "name": "Charlotte",
+    "state": "North Carolina",
+    "abbr": "NC",
+    "thumb": "./assets/cities/clt/thumb-a9b2f491b55e.jpg",
+    "frames": [
+      "./assets/cities/clt/frames-0-21e1bb51ab59.webp",
+      "./assets/cities/clt/frames-1-41ca175c4d6f.webp",
+      "./assets/cities/clt/frames-2-1aab4fdd0c6d.webp",
+      "./assets/cities/clt/frames-3-9c3918f30cd2.webp"
+    ]
+  },
+  "col": {
+    "name": "Columbus",
+    "state": "Ohio",
+    "abbr": "OH",
+    "thumb": "./assets/cities/col/thumb-87e3cced884c.jpg",
+    "frames": [
+      "./assets/cities/col/frames-0-4cccd8c6beab.webp",
+      "./assets/cities/col/frames-1-419ec344ac18.webp",
+      "./assets/cities/col/frames-2-d23474460b76.webp",
+      "./assets/cities/col/frames-3-a4a804814159.webp"
+    ]
+  },
+  "ind": {
+    "name": "Indianapolis",
+    "state": "Indiana",
+    "abbr": "IN",
+    "thumb": "./assets/cities/ind/thumb-58d724742ba1.jpg",
+    "frames": [
+      "./assets/cities/ind/frames-0-5b9a67047474.webp",
+      "./assets/cities/ind/frames-1-ddbd9f2a1a84.webp",
+      "./assets/cities/ind/frames-2-55766070cc71.webp",
+      "./assets/cities/ind/frames-3-37bf968eb4a1.webp"
+    ]
+  },
+  "sf": {
+    "name": "San Francisco",
+    "state": "California",
+    "abbr": "CA",
+    "thumb": "./assets/cities/sf/thumb-c56d9a2702a4.jpg",
+    "frames": [
+      "./assets/cities/sf/frames-0-b1ae1f5fee33.webp",
+      "./assets/cities/sf/frames-1-1cc1e065c33b.webp",
+      "./assets/cities/sf/frames-2-3f814f36999a.webp",
+      "./assets/cities/sf/frames-3-40dc293d3432.webp"
+    ]
+  },
+  "sea": {
+    "name": "Seattle",
+    "state": "Washington",
+    "abbr": "WA",
+    "thumb": "./assets/cities/sea/thumb-7626e3477d99.jpg",
+    "frames": [
+      "./assets/cities/sea/frames-0-5364bc419f62.webp",
+      "./assets/cities/sea/frames-1-2960a0c37be7.webp",
+      "./assets/cities/sea/frames-2-2f92e25764a9.webp",
+      "./assets/cities/sea/frames-3-4924a562f8b6.webp"
+    ]
+  },
+  "den": {
+    "name": "Denver",
+    "state": "Colorado",
+    "abbr": "CO",
+    "thumb": "./assets/cities/den/thumb-b87e11e5b484.jpg",
+    "frames": [
+      "./assets/cities/den/frames-0-0fc7c0737875.jpg",
+      "./assets/cities/den/frames-1-01a61584bb47.jpg",
+      "./assets/cities/den/frames-2-54ba7b71b55d.jpg",
+      "./assets/cities/den/frames-3-d9967457f5ce.jpg"
+    ]
+  },
+  "bna": {
+    "name": "Nashville",
+    "state": "Tennessee",
+    "abbr": "TN",
+    "thumb": "./assets/cities/bna/thumb-906f6577f8f4.jpg",
+    "frames": [
+      "./assets/cities/bna/frames-0-c2f32af187e4.webp",
+      "./assets/cities/bna/frames-1-231afd5f8bfc.webp",
+      "./assets/cities/bna/frames-2-77141c1a7790.webp",
+      "./assets/cities/bna/frames-3-eb25e0599995.webp"
+    ]
+  },
+  "okc": {
+    "name": "Oklahoma City",
+    "state": "Oklahoma",
+    "abbr": "OK",
+    "thumb": "./assets/cities/okc/thumb-99f135085c4d.jpg",
+    "frames": [
+      "./assets/cities/okc/frames-0-b8873368d08e.webp",
+      "./assets/cities/okc/frames-1-a2e2cdf6941e.webp",
+      "./assets/cities/okc/frames-2-84e4e469ced6.webp",
+      "./assets/cities/okc/frames-3-06e5175a7d32.webp"
+    ]
+  },
+  "tyo": {
+    "name": "Tokyo",
+    "state": "Japan",
+    "abbr": "JP",
+    "thumb": "./assets/cities/tyo/thumb-6fc9918d329a.webp",
+    "frames": [
+      "./assets/cities/tyo/frames-0-26cf3a3c18c8.webp",
+      "./assets/cities/tyo/frames-1-b9a75fb44600.webp",
+      "./assets/cities/tyo/frames-2-3e4f90e4222c.webp",
+      "./assets/cities/tyo/frames-3-148716467356.webp"
+    ]
+  },
+  "syd": {
+    "name": "Sydney",
+    "state": "Australia",
+    "abbr": "AU",
+    "thumb": "./assets/cities/syd/thumb-d99d87ec2d5c.webp",
+    "frames": [
+      "./assets/cities/syd/frames-0-bf87028ce18a.webp",
+      "./assets/cities/syd/frames-1-fb663c7e0c12.webp",
+      "./assets/cities/syd/frames-2-fea5015eab76.webp",
+      "./assets/cities/syd/frames-3-e1bca70dcdbe.webp"
+    ]
+  },
+  "sin": {
+    "name": "Singapore",
+    "state": "Singapore",
+    "abbr": "SG",
+    "thumb": "./assets/cities/sin/thumb-59025b6435f1.webp",
+    "frames": [
+      "./assets/cities/sin/frames-0-3830c64aa15a.webp",
+      "./assets/cities/sin/frames-1-b7cd73d1799b.webp",
+      "./assets/cities/sin/frames-2-93982e1fbf9d.webp",
+      "./assets/cities/sin/frames-3-6e24e03ec471.webp"
+    ]
+  },
+  "akl": {
+    "name": "Auckland",
+    "state": "New Zealand",
+    "abbr": "NZ",
+    "thumb": "./assets/cities/akl/thumb-11b4f8f29a5b.webp",
+    "frames": [
+      "./assets/cities/akl/frames-0-ec0bff55a3fd.webp",
+      "./assets/cities/akl/frames-1-e4d19b417469.webp",
+      "./assets/cities/akl/frames-2-d28e4b63cdef.webp",
+      "./assets/cities/akl/frames-3-27db700e49b4.webp"
+    ]
+  },
+  "dxb": {
+    "name": "Dubai",
+    "state": "United Arab Emirates",
+    "abbr": "AE",
+    "thumb": "./assets/cities/dxb/thumb-2581582646c8.webp",
+    "frames": [
+      "./assets/cities/dxb/frames-0-397ec68c6027.webp",
+      "./assets/cities/dxb/frames-1-262ca04af12c.webp",
+      "./assets/cities/dxb/frames-2-d0fcf4dd1e7a.webp",
+      "./assets/cities/dxb/frames-3-7667ab5bc2b7.webp"
+    ]
+  },
+  "bjs": {
+    "name": "Beijing",
+    "state": "China",
+    "abbr": "CN",
+    "thumb": "./assets/cities/bjs/thumb-7c1192ac367d.webp",
+    "frames": [
+      "./assets/cities/bjs/frames-0-98153aa53bb6.webp",
+      "./assets/cities/bjs/frames-1-97f1fe059039.webp",
+      "./assets/cities/bjs/frames-2-d4352ab6e8a4.webp",
+      "./assets/cities/bjs/frames-3-ee09489ab7c5.webp"
+    ]
+  },
+  "lon": {
+    "name": "London",
+    "state": "United Kingdom",
+    "abbr": "UK",
+    "thumb": "./assets/cities/lon/thumb-c0577c98de19.webp",
+    "frames": [
+      "./assets/cities/lon/frames-0-1ae47c94d1f4.webp",
+      "./assets/cities/lon/frames-1-905f5da62634.webp",
+      "./assets/cities/lon/frames-2-478867e82bf6.webp",
+      "./assets/cities/lon/frames-3-bd0238d8c756.webp"
+    ]
+  },
+  "par": {
+    "name": "Paris",
+    "state": "France",
+    "abbr": "FR",
+    "thumb": "./assets/cities/par/thumb-4fefbdfdc5cf.webp",
+    "frames": [
+      "./assets/cities/par/frames-0-30c70c10853b.webp",
+      "./assets/cities/par/frames-1-f6a69713bad5.webp",
+      "./assets/cities/par/frames-2-1794f4a111e8.webp",
+      "./assets/cities/par/frames-3-0776b25d0cf0.webp"
+    ]
+  },
+  "rom": {
+    "name": "Rome",
+    "state": "Italy",
+    "abbr": "IT",
+    "thumb": "./assets/cities/rom/thumb-129ebd90e0ac.webp",
+    "frames": [
+      "./assets/cities/rom/frames-0-0b0020e0dbc4.webp",
+      "./assets/cities/rom/frames-1-0c5f27f8d37e.webp",
+      "./assets/cities/rom/frames-2-e3b07ea9732a.webp",
+      "./assets/cities/rom/frames-3-d69f8f5a7e5e.webp"
+    ]
+  },
+  "ber": {
+    "name": "Berlin",
+    "state": "Germany",
+    "abbr": "DE",
+    "thumb": "./assets/cities/ber/thumb-393861e2e6bf.webp",
+    "frames": [
+      "./assets/cities/ber/frames-0-b7241702de50.webp",
+      "./assets/cities/ber/frames-1-a7d601e30061.webp",
+      "./assets/cities/ber/frames-2-ec66b46ba171.webp",
+      "./assets/cities/ber/frames-3-d1acb1e11d5a.webp"
+    ]
+  },
+  "prg": {
+    "name": "Prague",
+    "state": "Czechia",
+    "abbr": "CZ",
+    "thumb": "./assets/cities/prg/thumb-6e1daa7e0775.webp",
+    "frames": [
+      "./assets/cities/prg/frames-0-0da4344795b3.webp",
+      "./assets/cities/prg/frames-1-062040fbd463.webp",
+      "./assets/cities/prg/frames-2-972bd306c41d.webp",
+      "./assets/cities/prg/frames-3-aab97404be9e.webp"
+    ]
+  },
+  "ath": {
+    "name": "Athens",
+    "state": "Greece",
+    "abbr": "GR",
+    "thumb": "./assets/cities/ath/thumb-65ea2f0a91ce.webp",
+    "frames": [
+      "./assets/cities/ath/frames-0-59ee3abc0d4d.webp",
+      "./assets/cities/ath/frames-1-b623a87d6512.webp",
+      "./assets/cities/ath/frames-2-c16666d4e9aa.webp",
+      "./assets/cities/ath/frames-3-6e3e97906636.webp"
+    ]
+  },
+  "van": {
+    "name": "Vancouver",
+    "state": "Canada",
+    "abbr": "CA",
+    "thumb": "./assets/cities/van/thumb-6e9b53d6a4f0.webp",
+    "frames": [
+      "./assets/cities/van/frames-0-3e06ff99a0a9.webp",
+      "./assets/cities/van/frames-1-07c809b3b122.webp",
+      "./assets/cities/van/frames-2-51b4a4799790.webp",
+      "./assets/cities/van/frames-3-d26acde7b249.webp"
+    ]
+  },
+  "lis": {
+    "name": "Lisboa",
+    "state": "Portugal",
+    "abbr": "PT",
+    "thumb": "./assets/cities/lis/thumb-4162ba4c1368.webp",
+    "frames": [
+      "./assets/cities/lis/frames-0-c23d5506327f.webp",
+      "./assets/cities/lis/frames-1-d352d46cfa4b.webp",
+      "./assets/cities/lis/frames-2-981e8c483d0c.webp",
+      "./assets/cities/lis/frames-3-5233c6a33956.webp"
+    ]
+  },
+  "edi": {
+    "name": "Edinburgh",
+    "state": "United Kingdom",
+    "abbr": "UK",
+    "thumb": "./assets/cities/edi/thumb-f4c229ca9266.webp",
+    "frames": [
+      "./assets/cities/edi/frames-0-f23410766bd8.webp",
+      "./assets/cities/edi/frames-1-5a043fd5882e.webp",
+      "./assets/cities/edi/frames-2-0af6ea9d4093.webp",
+      "./assets/cities/edi/frames-3-cab24daf68ee.webp"
+    ]
+  },
+  "gva": {
+    "name": "Geneva",
+    "state": "Switzerland",
+    "abbr": "CH",
+    "thumb": "./assets/cities/gva/thumb-27ecbd5cb9ae.webp",
+    "frames": [
+      "./assets/cities/gva/frames-0-bb2196e07862.webp",
+      "./assets/cities/gva/frames-1-8b678af54d70.webp",
+      "./assets/cities/gva/frames-2-e496b157a480.webp",
+      "./assets/cities/gva/frames-3-4351eecff5c8.webp"
+    ]
+  }
+}

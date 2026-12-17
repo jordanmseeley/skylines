@@ -1,0 +1,722 @@
+{
+  "tyo": [
+    [
+      "1958",
+      "333 m",
+      "Tachū Naitō",
+      "Broadcasting over Tokyo",
+      "The tapering steel lattice carried television signals across a rapidly growing city. The orange and white paint makes the structure easier for aircraft to see.",
+      "Follow the bright legs to the observation decks.",
+      "https://en.wikipedia.org/wiki/Tokyo_Tower",
+      "Opened",
+      "Height"
+    ]
+  ],
+  "syd": [
+    [
+      "1973",
+      "65 m",
+      "Jørn Utzon",
+      "A family of shells",
+      "Utzon found a way to construct the different roof shapes from sections of a single sphere. That shared geometry made it possible to repeat precast components.",
+      "Find the white shells beside the bridge.",
+      "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+      "Opened",
+      "Height"
+    ]
+  ],
+  "sin": [
+    [
+      "2010",
+      "3",
+      "Safdie Architects",
+      "A park in the sky",
+      "A single rooftop park ties three hotel towers together. Its projecting end extends beyond the final tower, giving the complex its unmistakable silhouette.",
+      "Look for the long horizontal roof above the bay.",
+      "https://en.wikipedia.org/wiki/Marina_Bay_Sands",
+      "Opened",
+      "Hotel towers"
+    ]
+  ],
+  "akl": [
+    [
+      "1997",
+      "328 m",
+      "Craig Craig Moller",
+      "An Auckland compass",
+      "The observation levels wrap around a communications mast. Its slender profile makes it a useful point of reference from either side of Waitematā Harbour.",
+      "Look for the tallest needle across the water.",
+      "https://en.wikipedia.org/wiki/Sky_Tower_(Auckland)",
+      "Opened",
+      "Height"
+    ]
+  ],
+  "dxb": [
+    [
+      "2010",
+      "828 m",
+      "Adrian Smith at SOM",
+      "Stepping into the wind",
+      "Three wings support a central core. The changing setbacks along the height break up the wind patterns that can make a tall building sway.",
+      "Trace the setbacks from the fountain to the tip.",
+      "https://en.wikipedia.org/wiki/Burj_Khalifa",
+      "Opened",
+      "Height"
+    ]
+  ],
+  "bjs": [
+    [
+      "2018",
+      "528 m",
+      "Kohn Pedersen Fox",
+      "The shape of a vessel",
+      "The nickname China Zun refers to a ceremonial vessel. The tower narrows through the middle before opening outward again at its crown.",
+      "Find the flared crown to the right of the angular CCTV building.",
+      "https://en.wikipedia.org/wiki/CITIC_Tower",
+      "Completed",
+      "Height"
+    ]
+  ],
+  "lon": [
+    [
+      "1894",
+      "2",
+      "Horace Jones and John Wolfe Barry",
+      "A road that opens",
+      "The two central leaves pivot upward to let tall ships pass. The high walkways linked the towers even when the roadway was raised.",
+      "Look for the paired stone towers across the Thames.",
+      "https://en.wikipedia.org/wiki/Tower_Bridge",
+      "Opened",
+      "Opening leaves"
+    ]
+  ],
+  "par": [
+    [
+      "1889",
+      "330 m",
+      "Gustave Eiffel’s company",
+      "A temporary attraction that stayed",
+      "Built for the Paris world’s fair, the tower gained a lasting practical role as a platform for wireless transmission.",
+      "Follow the four feet as they converge above the city.",
+      "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "Opened",
+      "Tip height"
+    ]
+  ],
+  "rom": [
+    [
+      "1626",
+      "136 m",
+      "Bramante, Michelangelo, Maderno and others",
+      "A dome across the Tiber",
+      "Michelangelo took over a project already decades in the making. The dome rose after his death, above the great piers at the crossing of the church.",
+      "Look behind the broad facade for the ribbed dome.",
+      "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
+      "Consecrated",
+      "Dome height"
+    ]
+  ],
+  "ber": [
+    [
+      "1969",
+      "368 m",
+      "East German design and engineering teams",
+      "The sphere above Berlin",
+      "The television tower combined a broadcasting mast with a public observation floor and revolving restaurant. Its sphere stands above the roofs of Alexanderplatz.",
+      "Find the silver sphere to the left of the cathedral.",
+      "https://en.wikipedia.org/wiki/Fernsehturm_Berlin",
+      "Opened",
+      "Height"
+    ]
+  ],
+  "prg": [
+    [
+      "1357",
+      "516 m",
+      "Peter Parler and medieval builders",
+      "Stone arches across the Vltava",
+      "The medieval crossing links the Old Town with Malá Strana. The rows of sculptural groups along its parapets came centuries after construction began.",
+      "Find the stone arches behind the nearest road bridge. The sequence is illustrative.",
+      "https://en.wikipedia.org/wiki/Charles_Bridge",
+      "Work began",
+      "Length"
+    ]
+  ],
+  "ath": [
+    [
+      "447 BC",
+      "69.5 m",
+      "Iktinos and Kallikrates",
+      "The temple on the rock",
+      "The temple was dedicated to Athena. Slight curves in the platform and subtle changes in the columns give an apparently straight facade a more complex geometry.",
+      "Look for the row of pale columns on the hilltop.",
+      "https://en.wikipedia.org/wiki/Parthenon",
+      "Work began",
+      "Length"
+    ]
+  ],
+  "van": [
+    [
+      "1986",
+      "5",
+      "Zeidler Roberts and collaborators",
+      "A pavilion on the water",
+      "The Canadian pavilion at Expo 86 became a landmark on the downtown waterfront. Its white roof echoes the sails of boats in the inlet.",
+      "Find the white peaks below the mountains at the water’s edge.",
+      "https://en.wikipedia.org/wiki/Canada_Place",
+      "Opened",
+      "Roof sails"
+    ]
+  ],
+  "lis": [
+    [
+      "1966",
+      "2 decks",
+      "American Bridge Company",
+      "Two levels over the Tagus",
+      "The suspension bridge links Lisboa with Almada. Trains run beneath the road deck, a later addition to a bridge originally opened to motor traffic.",
+      "Look beyond the orange roofs for the red towers.",
+      "https://en.wikipedia.org/wiki/25_de_Abril_Bridge",
+      "Opened",
+      "Transport"
+    ]
+  ],
+  "edi": [
+    [
+      "1831",
+      "9",
+      "William Henry Playfair",
+      "A Greek monument in Scotland",
+      "A circular colonnade commemorates the Scottish philosopher Dugald Stewart. Its form borrows from the Monument of Lysicrates in Athens.",
+      "Look for the round temple in the foreground.",
+      "https://en.wikipedia.org/wiki/Dugald_Stewart_Monument",
+      "Completed",
+      "Columns"
+    ]
+  ],
+  "gva": [
+    [
+      "1951",
+      "140 m",
+      "Services Industriels de Genève",
+      "From valve to landmark",
+      "A pressure release in a hydraulic network inspired Geneva’s fountain. A later installation gave the plume its familiar height over the lake.",
+      "Look for the white plume against the mountains.",
+      "https://en.wikipedia.org/wiki/Jet_d%27Eau",
+      "Current height",
+      "Jet height"
+    ]
+  ],
+  "nyc": [
+    [
+      "2014",
+      "1776",
+      "David Childs, SOM",
+      "Two dates in one silhouette",
+      "The spire brings the tower to 1,776 feet, a reference to the Declaration of Independence. The roof stops at 1,368 feet, the height of the original North Tower.",
+      "Follow the triangular faces from the broad base to the spire.",
+      "https://en.wikipedia.org/wiki/One_World_Trade_Center",
+      "Opened"
+    ],
+    [
+      "2009",
+      "749r",
+      "Henry N. Cobb, Pei Cobb Freed & Partners",
+      "A curve facing the Hudson",
+      "Goldman Sachs brought its headquarters to Battery Park City in 2010. The building presents two different faces to Manhattan, a bowed glass wall toward the river and a straighter edge toward the street grid.",
+      "Find the wide curve to the left of One World Trade Center.",
+      "https://en.wikipedia.org/wiki/200_West_Street",
+      "Completed"
+    ],
+    [
+      "2018",
+      "1079",
+      "Rogers Stirk Harbour + Partners",
+      "Building around a transit hub",
+      "The lower part of this tower went up while financing for the full project was still being arranged. The finished offices sit above shops connected to the World Trade Center transit complex.",
+      "Find the taller of the two flat-topped glass towers to the right of the spire.",
+      "https://en.wikipedia.org/wiki/3_World_Trade_Center",
+      "Completed"
+    ],
+    [
+      "2013",
+      "978r",
+      "Fumihiko Maki",
+      "A quiet edge to the memorial",
+      "Maki designed a restrained glass surface beside the memorial plaza. The floor plan changes high above the street, where the upper offices narrow into a different shape.",
+      "Look for a slim, pale glass face just beyond Three World Trade Center.",
+      "https://en.wikipedia.org/wiki/4_World_Trade_Center",
+      "Opened"
+    ],
+    [
+      "1987",
+      "645r",
+      "César Pelli & Associates and HLW",
+      "A family of different roofs",
+      "This was Two World Financial Center before the complex became Brookfield Place. The waterfront towers share a material palette, but their roofs give each a distinct profile.",
+      "Find the low dome in front of the Trade Center towers.",
+      "https://en.wikipedia.org/wiki/225_Liberty_Street",
+      "Completed"
+    ]
+  ],
+  "la": [
+    [
+      "1989",
+      "1018",
+      "Pei Cobb Freed & Partners",
+      "Why locals call it Library Tower",
+      "The development used air rights from the nearby Central Library. That deal helped fund the library’s restoration and gave this tower its enduring nickname.",
+      "Look for the round crown above a series of narrowing shoulders.",
+      "https://en.wikipedia.org/wiki/U.S._Bank_Tower_%28Los_Angeles%29",
+      "Completed"
+    ],
+    [
+      "2017",
+      "1100",
+      "AC Martin Partners",
+      "Where does a tower end?",
+      "The roof reaches 928 feet. The permanent spire takes the architectural height past the neighboring U.S. Bank Tower, whose roof is higher. The answer to which is taller depends on what you measure.",
+      "Trace the sail-shaped roof into the narrow mast.",
+      "https://en.wikipedia.org/wiki/Wilshire_Grand_Center",
+      "Completed"
+    ],
+    [
+      "1973",
+      "858r",
+      "Charles Luckman",
+      "A former height champion",
+      "This dark office slab opened as the United California Bank Building. It held the Los Angeles height record until the arrival of the Library Tower in 1989.",
+      "Look for the dark rectangle with a light strip across its flat roof.",
+      "https://en.wikipedia.org/wiki/Aon_Center_%28Los_Angeles%29",
+      "Completed"
+    ]
+  ],
+  "chi": [
+    [
+      "1973",
+      "1451",
+      "Bruce Graham and Fazlur Khan, SOM",
+      "Nine tubes, one tower",
+      "The old Sears Tower starts as a three-by-three bundle of square structural tubes. The tubes end at different heights, creating the setbacks and letting the upper floors get smaller.",
+      "Count the steps in the silhouette below the two antennas.",
+      "https://en.wikipedia.org/wiki/Willis_Tower",
+      "Opened"
+    ],
+    [
+      "1969",
+      "1128",
+      "Bruce Graham and Fazlur Khan, SOM",
+      "Why the tower tapers",
+      "The former John Hancock Center stacks apartments above offices. The broad lower floors suit large workplaces, while the narrower upper floors put homes closer to windows. Giant diagonal braces help resist wind.",
+      "Follow the sloping sides toward the twin antennas.",
+      "https://en.wikipedia.org/wiki/John_Hancock_Center",
+      "Completed"
+    ],
+    [
+      "1973",
+      "1136",
+      "Edward Durell Stone and Perkins & Will",
+      "A marble experiment",
+      "The tower originally wore thin panels of Italian marble. When the stone began to bow and crack, crews replaced the exterior with much thicker granite panels.",
+      "Look for the pale, flat-topped shaft with tightly spaced vertical lines.",
+      "https://en.wikipedia.org/wiki/Aon_Center_%28Chicago%29",
+      "Opened"
+    ]
+  ],
+  "hou": [
+    [
+      "1982",
+      "1002",
+      "I. M. Pei & Partners",
+      "A fifth side",
+      "The former Texas Commerce Tower crosses the thousand-foot mark by just two feet. Cutting away one corner of a rectangular floor plan gives the building an unusual fifth face.",
+      "Look for the broad, dark tower with a narrow side face.",
+      "https://en.wikipedia.org/wiki/JPMorgan_Chase_Tower_%28Houston%29",
+      "Completed"
+    ],
+    [
+      "1983",
+      "992r",
+      "Richard Keating, SOM",
+      "A second downtown below ground",
+      "An escalator connection gives pedestrians access from the street to Houston’s extensive underground walkway system. The network links office buildings, shops and restaurants beneath downtown.",
+      "Look for the rounded green glass facade beside the taller, straight-sided tower.",
+      "https://en.wikipedia.org/wiki/Wells_Fargo_Plaza_%28Houston%29",
+      "Opened"
+    ],
+    [
+      "1987",
+      "762r",
+      "M. Nasr & Partners",
+      "A temple above Houston",
+      "A visit to Mexico’s Yucatán Peninsula inspired the stepped crown. The designers used stone to evoke a Maya temple perched above a much smoother glass office building.",
+      "Find the pale stair-step silhouette beside the glass towers.",
+      "https://en.wikipedia.org/wiki/Heritage_Plaza",
+      "Opened"
+    ]
+  ],
+  "phx": [
+    [
+      "1972",
+      "483r",
+      "Welton Becket and Associates",
+      "Three banks, one tower",
+      "The tower’s names trace the consolidation of American banking. Valley Bank Center became Bank One Center and then Chase Tower as the institutions behind the signs changed.",
+      "Look for a light vertical band dividing two darker faces.",
+      "https://en.wikipedia.org/wiki/Chase_Tower_%28Phoenix%29",
+      "Built"
+    ]
+  ],
+  "phl": [
+    [
+      "2018",
+      "1121",
+      "Foster + Partners",
+      "A hotel above a workplace",
+      "Comcast put technology teams and television studios in the same tower as a Four Seasons hotel. Hotel guests ride up to a lobby on the 60th floor, above most of the offices.",
+      "Find the offset spine extending above the roof on the left.",
+      "https://en.wikipedia.org/wiki/Comcast_Technology_Center",
+      "Completed"
+    ],
+    [
+      "2008",
+      "973",
+      "Robert A. M. Stern Architects",
+      "A screen hiding in the lobby",
+      "The Comcast Experience uses a huge video wall that can imitate the surrounding wood paneling. When the image begins to move, the lobby wall appears to come alive.",
+      "Find the flat, bright crown between the taller Comcast tower and the Liberty Place spires.",
+      "https://en.wikipedia.org/wiki/Comcast_Center",
+      "Completed"
+    ],
+    [
+      "1987",
+      "945",
+      "Helmut Jahn",
+      "Breaking Philadelphia’s height custom",
+      "For generations, developers kept the skyline below William Penn’s statue on City Hall. One Liberty Place broke that informal agreement and opened the way for a much taller Center City.",
+      "Look for the taller of the two pointed blue crowns.",
+      "https://en.wikipedia.org/wiki/Liberty_Place",
+      "Completed"
+    ],
+    [
+      "1990",
+      "848",
+      "Helmut Jahn",
+      "A pair with different proportions",
+      "The second Liberty Place tower arrived three years after the first. Its crown is shorter and broader, and some upper office floors were later converted to residences.",
+      "Compare its compact crown with the longer spire next door.",
+      "https://en.wikipedia.org/wiki/Liberty_Place",
+      "Completed"
+    ]
+  ],
+  "sa": [
+    [
+      "1968",
+      "750t",
+      "O’Neil Ford",
+      "A restaurant raised from the ground",
+      "Workers assembled the large circular top near ground level and then lifted it up the shaft. The tower was the centerpiece of HemisFair ’68, San Antonio’s world’s fair.",
+      "Find the wide observation deck balanced on a slender column.",
+      "https://en.wikipedia.org/wiki/Tower_of_the_Americas",
+      "Opened"
+    ],
+    [
+      "1929",
+      "404",
+      "Atlee and Robert Ayres",
+      "A skyscraper with a store downstairs",
+      "The Smith-Young Tower anchored a much larger development that was only partly built. Sears opened in the lower floors in 1929, bringing department-store shoppers into the new skyscraper.",
+      "Find the green pointed roof and the flag above it.",
+      "https://en.wikipedia.org/wiki/Tower_Life_Building",
+      "Completed"
+    ]
+  ],
+  "sd": [
+    [
+      "1992",
+      "497",
+      "Skidmore, Owings & Merrill",
+      "Two towers, eleven years apart",
+      "The Harbor Tower opened first. The Seaport Tower followed in 2003, turning a single waterfront hotel into a pair. The height shown here is for the taller Harbor Tower.",
+      "Look for the two pale towers with steep, angular rooflines.",
+      "https://en.wikipedia.org/wiki/Manchester_Grand_Hyatt_San_Diego",
+      "First tower"
+    ]
+  ],
+  "dal": [
+    [
+      "1978",
+      "561",
+      "Welton Becket and Associates",
+      "A utopian name",
+      "The tower takes its name from Dallas’s Reunion district. The district commemorates La Réunion, a community founded by European settlers in the 1850s on the other side of the Trinity River.",
+      "Find the sphere suspended above the riverbank.",
+      "https://en.wikipedia.org/wiki/Reunion_Tower",
+      "Completed"
+    ],
+    [
+      "1986",
+      "720",
+      "Pei Cobb Freed & Partners",
+      "A different shape from every side",
+      "The sloping glass faces make this tower appear to change shape as you walk around it. Its name comes from the plaza at its base, designed with 172 fountains.",
+      "Trace the long diagonal across the green glass.",
+      "https://en.wikipedia.org/wiki/Fountain_Place",
+      "Completed"
+    ],
+    [
+      "1985",
+      "921",
+      "JPJ Architects",
+      "Drawing a building with light",
+      "Green argon tubes once traced the edges of the building after dark. A later LED system made it possible to change the color of the outline for special occasions.",
+      "Try the Night preset and look for the green perimeter.",
+      "https://en.wikipedia.org/wiki/Bank_of_America_Plaza_%28Dallas%29",
+      "Completed"
+    ],
+    [
+      "1987",
+      "738r",
+      "Skidmore, Owings & Merrill",
+      "The hole in the crown",
+      "Dallas Arts Tower, long known as Chase Tower, has an opening cut through its curved upper section. The void earned the building the nickname “keyhole building.”",
+      "Find the arched opening near the right edge of the skyline.",
+      "https://en.wikipedia.org/wiki/Chase_Tower_%28Dallas%29",
+      "Completed"
+    ]
+  ],
+  "fw": [
+    [
+      "1982",
+      "477",
+      "City Center complex",
+      "A short reign",
+      "This was Fort Worth’s tallest building for about a year, until Burnett Plaza overtook it in 1983. The two City Center towers have related pinwheel-shaped plans, but they differ in height.",
+      "Look for the red-brown tower with stepped shoulders.",
+      "https://en.wikipedia.org/wiki/Wells_Fargo_Tower_%28Fort_Worth%2C_Texas%29",
+      "Completed"
+    ]
+  ],
+  "jax": [
+    [
+      "1990",
+      "620r",
+      "Murphy/Jahn",
+      "A bank merger written in the skyline",
+      "Barnett Bank built this tower as its headquarters. It became NationsBank Tower after an acquisition, then took the Bank of America name after another merger.",
+      "Find the small pyramid at the top of a blue glass shaft.",
+      "https://en.wikipedia.org/wiki/Bank_of_America_Tower_%28Jacksonville%29",
+      "Completed"
+    ],
+    [
+      "1974",
+      "535r",
+      "KBJ Architects",
+      "Why the base flares out",
+      "Independent Life wanted a building people could recognize as a symbol of both the company and Jacksonville. The architects widened the frame at street level, giving it a distinctive stance beside the river.",
+      "Look for the two pale supports spreading outward at the bottom.",
+      "https://en.wikipedia.org/wiki/1_Independent_Square_%28Jacksonville%29",
+      "Completed"
+    ]
+  ],
+  "aus": [
+    [
+      "2019",
+      "690",
+      "Rhode Partners",
+      "A stack of neighborhoods",
+      "The residential tower groups its 370 homes into offset sections. The shifts create the impression of blocks balanced on one another, earning it the nickname “Jenga Tower.”",
+      "Follow the staggered edges from the river toward the roof.",
+      "https://en.wikipedia.org/wiki/The_Independent_%28Austin%2C_Texas%29",
+      "Completed"
+    ],
+    [
+      "2004",
+      "515r",
+      "Duda/Paine Architects and HKS",
+      "A crown made of folded glass",
+      "The designers carried the blue glass facade up into a series of pointed fins. At street level the tower has a broad footprint, but the top reads as a much lighter cluster of narrow blades.",
+      "Look for the silver points above the blue facade near the center.",
+      "https://en.wikipedia.org/wiki/Frost_Bank_Tower",
+      "Opened"
+    ]
+  ],
+  "sj": [
+    [
+      "1888",
+      "36i",
+      "John Wright",
+      "A road before a telescope",
+      "James Lick made a road to the summit a condition of his observatory project. In 1888 the great refractor saw first light. Its 36-inch lens was then the largest of its kind in the world.",
+      "Look far beyond downtown for a tiny white dome on the right-hand ridge.",
+      "https://en.wikipedia.org/wiki/Lick_Observatory",
+      "First light"
+    ]
+  ],
+  "clt": [
+    [
+      "1992",
+      "871r",
+      "César Pelli and HKS",
+      "A crown for a banking city",
+      "Charlotte’s banking expansion found a very visible home in this headquarters. The tower rises through a series of setbacks before a ring of spires gives the top its crown.",
+      "Look for the tallest pale crown in the center of Uptown.",
+      "https://en.wikipedia.org/wiki/Bank_of_America_Corporate_Center",
+      "Completed"
+    ],
+    [
+      "2010",
+      "786r",
+      "tvsdesign",
+      "An energy company’s former address",
+      "Wachovia developed this tower before Wells Fargo acquired the bank. Duke Energy became the namesake tenant, and the building later adopted its street address as its name.",
+      "Follow the diagonal lines that form a bright V at the roof.",
+      "https://en.wikipedia.org/wiki/550_South_Tryon",
+      "Opened"
+    ]
+  ],
+  "col": [
+    [
+      "1927",
+      "555",
+      "C. Howard Crane",
+      "An insurance company’s monument",
+      "The American Insurance Union commissioned this Art Deco tower as its headquarters. For decades the building dominated Columbus, and its illuminated crown served as a beacon for aviators.",
+      "Find the slender cream-colored tower with a sculpted crown.",
+      "https://en.wikipedia.org/wiki/LeVeque_Tower",
+      "Completed"
+    ]
+  ],
+  "ind": [
+    [
+      "1990",
+      "811t",
+      "KlingStubbins",
+      "The roof is only part of the story",
+      "The roof reaches 701 feet. The twin spires, designed to house communications equipment, add another 110 feet. Earlier signs carried the Bank One and Chase names.",
+      "Find the two thin masts above the bright cap.",
+      "https://en.wikipedia.org/wiki/Salesforce_Tower_%28Indianapolis%29",
+      "Completed"
+    ],
+    [
+      "1888",
+      "1888y",
+      "Edwin May and Adolf Scherrer",
+      "A design handed from one architect to another",
+      "Edwin May won the design competition but died early in construction. Adolf Scherrer carried the project through to completion. This was Indiana’s fourth statehouse.",
+      "Look low on the left for the green dome among the office buildings.",
+      "https://en.wikipedia.org/wiki/Indiana_Statehouse",
+      "Completed"
+    ]
+  ],
+  "sf": [
+    [
+      "2018",
+      "1070",
+      "Pelli Clarke Pelli Architects",
+      "The top is a canvas",
+      "The upper crown houses a light installation that translates scenes from around San Francisco into moving patterns. The building began life on the drawing board as Transbay Tower.",
+      "Find the tall rounded tip rising above the Bay Bridge.",
+      "https://en.wikipedia.org/wiki/Salesforce_Tower",
+      "Completed"
+    ],
+    [
+      "1972",
+      "853r",
+      "William Pereira and Harry Som",
+      "Why the pyramid has wings",
+      "The narrowing floor plates left little room for the lifts and stairs near the top. The two projecting wings give those systems space while the central pyramid keeps tapering.",
+      "Find the sharp white point on the right.",
+      "https://en.wikipedia.org/wiki/Transamerica_Pyramid",
+      "Completed"
+    ],
+    [
+      "2018",
+      "803t",
+      "Heller Manus Architects",
+      "A tower beside an elevated park",
+      "Offices occupy the lower floors and homes sit above them. A pedestrian bridge connects the building directly to the elevated park on top of the transit center.",
+      "Find the slim glass tower with diagonal bracing left of Salesforce Tower.",
+      "https://en.wikipedia.org/wiki/181_Fremont",
+      "Completed"
+    ]
+  ],
+  "sea": [
+    [
+      "1962",
+      "605t",
+      "John Graham & Company",
+      "A restaurant in the sky",
+      "A visit to a television tower in Stuttgart gave Seattle hotelier Edward Carlson an idea for the 1962 World’s Fair. The result was a restaurant and observation deck high above the fairgrounds.",
+      "Follow the legs inward to the waist and outward to the saucer.",
+      "https://en.wikipedia.org/wiki/Space_Needle",
+      "Opened"
+    ],
+    [
+      "1985",
+      "933",
+      "Chester Lindsey Architects",
+      "Three curves in one tower",
+      "The dark facade wraps around three overlapping curved sections. Their different heights give the building a stepped profile that changes as you move around downtown.",
+      "Look behind the Space Needle for the tall, nearly black tower.",
+      "https://en.wikipedia.org/wiki/Columbia_Center",
+      "Completed"
+    ]
+  ],
+  "den": [
+    [
+      "1983",
+      "698r",
+      "Philip Johnson",
+      "Denver’s cash register",
+      "The upper floors curve inward beneath a roof that resembles the housing of an antique cash register. Denver residents gave the tower a nickname that outlasted its original identity as One Norwest Center.",
+      "Follow the sloping roof into the smaller curve on the right.",
+      "https://en.wikipedia.org/wiki/Wells_Fargo_Center_%28Denver%29",
+      "Completed"
+    ],
+    [
+      "1983",
+      "709r",
+      "Metz, Train & Youngren",
+      "The skyline as a billboard",
+      "US West, Qwest and CenturyLink occupied this tower in succession. The illuminated signs high on its facade made changes in the telecommunications industry visible across downtown.",
+      "Find the brown grid of windows to the right of the Cash Register Building.",
+      "https://en.wikipedia.org/wiki/1801_California_Street",
+      "Completed"
+    ]
+  ],
+  "bna": [
+    [
+      "1994",
+      "617t",
+      "Earl Swensson Associates",
+      "How Nashville got its bat ears",
+      "The former AT&T Building began as a South Central Bell headquarters. Two spires above the dark central facade gave it a silhouette that locals nicknamed the Batman Building. It now goes by 333 Commerce.",
+      "Find the two pointed ears above the Cumberland River.",
+      "https://en.wikipedia.org/wiki/333_Commerce",
+      "Opened"
+    ]
+  ],
+  "okc": [
+    [
+      "2012",
+      "844",
+      "Pickard Chilton",
+      "How fewer floors can reach higher",
+      "Devon’s tower has 50 floors, two fewer than Tulsa’s BOK Tower. Yet Devon rises higher. The space between floors and the shape of a roof both affect a building’s final height.",
+      "Find the broad glass shaft with a V at its summit.",
+      "https://en.wikipedia.org/wiki/Devon_Energy_Center",
+      "Completed"
+    ],
+    [
+      "1931",
+      "406r",
+      "Weary & Alford Company",
+      "From bank offices to hotel rooms",
+      "The Art Deco tower began as a banking headquarters. A large conversion brought a hotel and apartments to the building, giving its upper floors a second life after banking hours.",
+      "Look for the narrow, tiered crown to the right of Devon Tower.",
+      "https://en.wikipedia.org/wiki/First_National_Center_%28Oklahoma_City%29",
+      "Opened"
+    ]
+  ]
+}

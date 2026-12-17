@@ -1,0 +1,187 @@
+{
+  "tyo": [
+    35.68,
+    139.69,
+    "Asia/Tokyo"
+  ],
+  "syd": [
+    -33.86,
+    151.21,
+    "Australia/Sydney"
+  ],
+  "sin": [
+    1.29,
+    103.85,
+    "Asia/Singapore"
+  ],
+  "akl": [
+    -36.85,
+    174.76,
+    "Pacific/Auckland"
+  ],
+  "dxb": [
+    25.2,
+    55.27,
+    "Asia/Dubai"
+  ],
+  "bjs": [
+    39.91,
+    116.4,
+    "Asia/Shanghai"
+  ],
+  "lon": [
+    51.51,
+    -0.13,
+    "Europe/London"
+  ],
+  "par": [
+    48.86,
+    2.35,
+    "Europe/Paris"
+  ],
+  "rom": [
+    41.9,
+    12.49,
+    "Europe/Rome"
+  ],
+  "ber": [
+    52.52,
+    13.4,
+    "Europe/Berlin"
+  ],
+  "prg": [
+    50.08,
+    14.43,
+    "Europe/Prague"
+  ],
+  "ath": [
+    37.98,
+    23.73,
+    "Europe/Athens"
+  ],
+  "van": [
+    49.28,
+    -123.12,
+    "America/Vancouver"
+  ],
+  "lis": [
+    38.72,
+    -9.14,
+    "Europe/Lisbon"
+  ],
+  "edi": [
+    55.95,
+    -3.19,
+    "Europe/London"
+  ],
+  "gva": [
+    46.2,
+    6.14,
+    "Europe/Zurich"
+  ],
+  "nyc": [
+    40.713,
+    -74.006,
+    "America/New_York"
+  ],
+  "la": [
+    34.052,
+    -118.244,
+    "America/Los_Angeles"
+  ],
+  "chi": [
+    41.88,
+    -87.63,
+    "America/Chicago"
+  ],
+  "hou": [
+    29.76,
+    -95.37,
+    "America/Chicago"
+  ],
+  "phx": [
+    33.45,
+    -112.07,
+    "America/Phoenix"
+  ],
+  "phl": [
+    39.95,
+    -75.165,
+    "America/New_York"
+  ],
+  "sa": [
+    29.425,
+    -98.494,
+    "America/Chicago"
+  ],
+  "sd": [
+    32.716,
+    -117.16,
+    "America/Los_Angeles"
+  ],
+  "dal": [
+    32.777,
+    -96.797,
+    "America/Chicago"
+  ],
+  "fw": [
+    32.755,
+    -97.33,
+    "America/Chicago"
+  ],
+  "jax": [
+    30.332,
+    -81.656,
+    "America/New_York"
+  ],
+  "aus": [
+    30.267,
+    -97.743,
+    "America/Chicago"
+  ],
+  "sj": [
+    37.336,
+    -121.89,
+    "America/Los_Angeles"
+  ],
+  "clt": [
+    35.227,
+    -80.843,
+    "America/New_York"
+  ],
+  "col": [
+    39.962,
+    -83,
+    "America/New_York"
+  ],
+  "ind": [
+    39.768,
+    -86.158,
+    "America/Indiana/Indianapolis"
+  ],
+  "sf": [
+    37.79,
+    -122.4,
+    "America/Los_Angeles"
+  ],
+  "sea": [
+    47.607,
+    -122.33,
+    "America/Los_Angeles"
+  ],
+  "den": [
+    39.74,
+    -104.99,
+    "America/Denver"
+  ],
+  "bna": [
+    36.16,
+    -86.78,
+    "America/Chicago"
+  ],
+  "okc": [
+    35.468,
+    -97.516,
+    "America/Chicago"
+  ]
+}

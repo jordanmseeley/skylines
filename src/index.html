@@ -1,0 +1,81 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Skylines · A living window into the world</title>
+<meta name="description" content="Explore 37 cities through 83 illustrated viewpoints driven by local time and weather. Fly across a sunlit globe, tour landmarks, or watch the seasons change.">
+<meta name="theme-color" content="#071324">
+<link rel="stylesheet" href="./viewer.css">
+<script defer src="./viewer.js"></script>
+<body class=live>
+<main title="Drag to pan · Click to toggle controls" aria-label="Denver skyline looking west toward the Rocky Mountains"><section id=scene hidden></section></main><canvas id=clouds></canvas><div id=haze></div><canvas id=weather></canvas><div class=shade></div>
+<header><button id=choose aria-haspopup="dialog" title="Change city"><span><strong>Denver</strong><small id=state>Colorado</small></span><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><button id=lensopen hidden aria-haspopup="dialog" aria-label="Change viewpoint"></button><button id=timeLaunch hidden title="Denver Time Machine" aria-label="Denver Time Machine"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7M12 7v5l4 2"/></svg><span>Time Machine</span></button><button id=directory class=round title="Browse landmarks" aria-label="City Explorer" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M16 8l-2.5 5.5L8 16l2.5-5.5Z"/></svg><span>City Explorer</span></button><button class=round id=reveal aria-pressed=false aria-label="Show mapped landmarks"><svg viewBox="0 0 24 24"><path d="M3 21V8h6v13M9 21V3h8v18M17 11h4v10M2 21h20M12 7h2m-2 4h2m-2 4h2"/></svg></button><button class=round id=motion><svg viewBox="0 0 24 24"><path d="M2 12h20M12 2v20M2 12l4-4M2 12l4 4M22 12l-4 4M22 12l-4-4M12 2l4 4M12 2L8 6M12 22l4-4M12 22l-4-4"/></svg></button><button class=round id=hide title="Hide controls · click the scene to restore" aria-label="Hide controls"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+<button class=round id=full title="Toggle fullscreen" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button></header>
+<footer><div id=dock><div id=switcher role=group aria-label="Time mode"><button id=live aria-pressed=true>Live</button><button id=manual aria-pressed=false>Explore</button></div>
+<button id=yearopen hidden aria-controls=yearpanel aria-expanded=false>Seasons</button><button id=wxopen hidden aria-controls=wxpanel aria-expanded=false title="Weather controls">Weather</button><button id=activity class=round aria-label="City activity"><svg viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg></button>
+<button id=sound class=round aria-label="Play city sounds" aria-pressed=false title="Play city sounds"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z M16 8Q20 12 16 16M19 5Q25 12 19 19"/><path id=slash d="M3 3L21 21"/></svg></button>
+<input type=range id=volume min=0 max=100 value=32 aria-label="Ambient volume" hidden></div><div class=row><time></time><div id=period><div id=phase></div><div id=zone></div></div><button class=round id=play aria-label="Play time-lapse"></button></div>
+<div id=times></div><div id=mooninfo><canvas id=disk width=64 height=64></canvas><span id=lunar></span></div><div id=conditions><div id=summary></div><div id=detail></div><a id=source target="_blank" rel="noopener noreferrer" href="https://open-meteo.com/">Weather by Open-Meteo</a> <button id=retry hidden>Retry</button></div><div class=rail><div class=track></div><input type=range min=0 max=1439 value=1110 aria-label="Time of day"></div><nav></nav></footer>
+<aside id=guide hidden aria-labelledby=buildingname>
+<div class=bar><button id=allbuild>‹ All landmarks</button><button id=exitguide aria-label="Close profile">×</button></div>
+<div class=inside><small id=locationname></small><h2 id=buildingname></h2><p id=addr></p><p id=uncertain hidden>Approximate match in this illustrated skyline</p>
+<div class=facts><div><b id=year></b><small id=yearlabel></small></div><div><b id=measure></b><small id=metric></small></div></div>
+<canvas id=locator width=800 height=450 aria-label="Landmark in the daytime skyline"></canvas><p id=designer></p><h3 id=storytitle></h3><p id=story></p><p id=hint></p>
+<div class=links><a id=article target="_blank" rel="noopener noreferrer">Read on Wikipedia ↗</a><a id=maplink target="_blank" rel="noopener noreferrer">View on map ↗</a></div></div>
+<div id=tour><button id=prevbuilding>← Previous</button><span id=counter></span><button id=nextbuilding>Next →</button></div>
+</aside>
+<dialog id=catalog aria-labelledby=cattitle><div class=top><h2 id=cattitle>City Explorer</h2><button class=round id=exitlist aria-label="Close directory">×</button></div>
+<label class=search><input type=search id=findbuilding autocomplete=off aria-label="Search landmarks" placeholder="Landmark, city or architect"></label><div id=entries></div></dialog>
+<aside id=yearpanel hidden aria-label="Seasons">
+<div class=wxrow><small id=yearplace></small><button id=yearclose aria-label="Close seasons">×</button></div>
+<div class=wxrow><h2 id=yearmonth></h2><button id=yeartoday>Today</button></div>
+<div id=yearpicks></div>
+<div id=yearmonths></div>
+<div id=yearlight><div class=wxrow><span id=yearrise></span><b id=yearduration></b><span id=yearset></span></div><div id=daybar><div id=daylength></div><div id=daypin></div></div></div>
+<p id=yeardetail></p>
+<div class=wxrow><button id=yearplay>Play year</button><button id=yearlock aria-pressed=true>Keep month</button></div>
+</aside>
+<aside id=wxpanel aria-label="Weather controls" hidden>
+<div class=wxrow><div><small id=wxtown>Weather</small><h2 id=wxheading>Local weather</h2></div><button id=wxclose aria-label="Close weather">×</button></div>
+<div id=wxchoices></div>
+<div id=wxsliders>
+<label for=wxamount>Intensity <output id=wxlevel></output></label>
+<input type=range min=1 max=100 id=wxamount value=75>
+<label for=wxspeed>Wind <output id=wxmph></output></label>
+<div class=wxrow><input id=wxspeed type=range min=0 max=55 value=14><select id=wxbearing aria-label="Wind from"><option>N</option><option>NE</option><option>E</option><option>SE</option><option>S</option><option>SW</option><option>W</option><option>NW</option></select></div>
+</div>
+<div id=wxoptions><button id=wxglass aria-pressed=true>Glass drops</button><button id=wxflash aria-pressed=false>Lightning</button></div>
+<button id=wxhold aria-pressed=false>Keep preview when switching cities</button><p id=wxnote></p></aside>
+<dialog id=lenses aria-labelledby=lenstitle>
+<div class=lensbar><div><small id=lenscity></small><h2 id=lenstitle>Viewpoints</h2></div><button id=lensclose class=round aria-label="Close viewpoints">×</button></div>
+<div id=shots></div>
+<div id=lensfooter><label for=lensinterval>Change view</label><select id=lensinterval><option value=0>Manually</option><option value=30>Every 30 seconds</option><option value=120>Every 2 minutes</option><option value=300>Every 5 minutes</option></select><button id=lensdone>Done</button></div>
+</dialog>
+<button id=recover hidden></button><div id=changing role=status hidden></div>
+<aside id=tip hidden role=status><b id=landmark></b><div id=street></div><div id=estimate hidden>Approximate match</div><small>Click for the story →</small></aside><button hidden id=tourstop></button><dialog id=flight aria-labelledby=legname>
+<canvas id=passage aria-hidden=true></canvas>
+<div id=legtop><span id=legname></span><button id=land>Skip <span>↵</span></button></div>
+<div id=legbottom><div id=legmeta></div><div id=arrival></div><div id=legline><div></div></div></div>
+</dialog>
+<dialog id=picker aria-labelledby=heading><div class=top><h2 id=heading>World atlas</h2><div id=views><button id=sphere aria-pressed=true>Globe</button><button id=tiles aria-pressed=false>Grid</button></div><button id=flymode aria-label="Cinematic travel" aria-pressed=true>Cinematic</button><button id=close class=round aria-label="Close">×</button></div>
+<div id=atlas>
+<div id=planet><canvas id=orb aria-label="Earth in real time. Drag to rotate, scroll to zoom, or choose a city from the list."></canvas>
+<div id=utc></div><div id=tools><button id=spin aria-label="Pause rotation">Ⅱ</button><button id=plus aria-label="Zoom in">+</button><button id=minus aria-label="Zoom out">−</button></div>
+<div id=pininfo></div><div id=key>☀ Daylight　<span>◐ Twilight</span>　☾ Night</div></div>
+<div id=dest><label class=search><input id=query type=search aria-label="Find city, country or state" autocomplete=off placeholder="Search 37 cities"></label><div id=results></div></div></div>
+<div id=tours><label for=route>Live tour</label><select id=route><option value=off>Off</option><option value=world>World Tour</option><option value=weather>Storm Chaser</option><option value=sun>Follow the Sun</option><option value=gold>Golden Hour</option><option value=night>After Dark</option><option value=opp>Opposite World</option></select><select id=pace aria-label="Change city every"><option value=30>30 sec</option><option value=120 selected>2 min</option><option value=300>5 min</option><option value=900>15 min</option></select><button id=go>Done</button></div>
+</dialog><dialog id=machine aria-label="Denver Time Machine">
+ <section id=stage>
+  <canvas id=past width=1672 height=941></canvas>
+  <canvas id=present width=1672 height=941 hidden></canvas>
+  <div id=wipe hidden><div id=divider><b>↔</b></div><input id=split type=range min=0 max=100 value=50 aria-label="Compare with 2026"><span id=thenlabel></span><span id=nowlabel>2026</span></div>
+ </section>
+ <div id=tmTop><div><small>Denver · Colorado</small><b>Time Machine</b></div>
+  <button id=compare aria-pressed=false>Compare with 2026</button>
+  <button id=exitmachine aria-label="Exit Time Machine">×</button>
+ </div>
+ <div id=tmBottom>
+  <div id=historycard><div><small id=eraKind></small><h2 id=eraName></h2><p id=eraStory></p><a id=eraSource target=_blank rel="noopener noreferrer">Historical source ↗</a></div>
+  <div id=timelight><label for=hour>Time of day</label><b id=hourtext></b><input type=range id=hour min=0 max=1439 value=720 step=1><div id=hourbuttons><button data-minute=390>Sunrise</button><button data-minute=720>Noon</button><button data-minute=1110>Sunset</button><button data-minute=1320>Night</button></div></div></div>
+  <div id=progressline><button id=journey aria-label="Play history">▶</button><div id=dates></div></div>
+ </div>
+ <div id=loading hidden>Loading skyline…</div>
+</dialog>
+<noscript>Enable JavaScript to explore Skylines.</noscript>
+</html>

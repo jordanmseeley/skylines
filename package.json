@@ -1,0 +1,13 @@
+{
+  "name": "skylines",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An illustrated world atlas driven by local time, sunlight and weather",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "standalone": "node scripts/build.mjs --standalone",
+    "test": "node scripts/build.mjs && node --test test/*.test.mjs",
+    "start": "node scripts/build.mjs && node scripts/preview.mjs"
+  }
+}
